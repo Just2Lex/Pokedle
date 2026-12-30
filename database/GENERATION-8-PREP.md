@@ -1,5 +1,7 @@
 # Generation VIII import (#810–905)
 
+> **Статус на 2026-12-30:** это историческая инструкция импорта поколения, а не список ещё не выполненных задач. Диапазон этого поколения уже присутствует в каноническом `database/pokemon.json`. Для текущего состояния см. [`../docs/PROJECT_STATUS.md`](../docs/PROJECT_STATUS.md) и [`../docs/DATABASE.md`](../docs/DATABASE.md). Не запускайте sync повторно без конкретной причины и проверки diff.
+
 1. Extract the patch into the project root and overwrite the included files.
 2. Run `npm run database:sync-gen8` to import the 96 Generation VIII entries.
 3. Run `npm run database:validate` and `npm run database:verify-gen8`.

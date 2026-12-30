@@ -1,5 +1,7 @@
 # Generation IV integration (#387–493)
 
+> **Статус на 2026-12-30:** это историческая инструкция импорта поколения, а не список ещё не выполненных задач. Диапазон этого поколения уже присутствует в каноническом `database/pokemon.json`. Для текущего состояния см. [`../docs/PROJECT_STATUS.md`](../docs/PROJECT_STATUS.md) и [`../docs/DATABASE.md`](../docs/DATABASE.md). Не запускайте sync повторно без конкретной причины и проверки diff.
+
 Generation IV adds 107 base species to the canonical `database/pokemon.json` catalogue. The editorial file `database/generation-4-content.json` contains the official Russian Cyrillic names, English names, canonical PokéAPI species slugs, curated Pokedle habitat classifications, and bilingual factual clues for National Dex #0387–0493. PokéAPI does not currently provide habitat values for these species, so Pokedle assigns each one to an existing supported habitat category rather than filling the filter with `unknown`.
 
 ## Import

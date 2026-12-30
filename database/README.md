@@ -1,57 +1,60 @@
 # Pokémon database
 
-Основной источник записей: `database/pokemon.json`. Каталог Pokedle поддерживает базовые виды National Dex поколений I–IX. У каждого покемона должен быть уникальный четырёхзначный `id`, совпадающий с `nationalDex`.
+> Актуальный подробный справочник: [`../docs/DATABASE.md`](../docs/DATABASE.md). Этот файл оставлен как точка входа для разработчиков, работающих непосредственно в `database/`.
+
+## Канонический каталог
+
+Единственный источник записей приложения — `database/pokemon.json`. В архиве на 2026-12-30 каталог содержит **1 025 базовых видов National Dex #0001–1025**, поколения I–IX.
+
+`data/pokemon.json` и `pokemon-game-data/data/pokemon.json` — устаревшие копии. Не используйте их для добавления и редактирования новых записей.
 
 ## DESCRIPTION
 
-`quote.ru` и `quote.en` — короткие фактические подсказки для викторины. Они должны описывать реальные особенности покемона и помогать его узнать; это не обязаны быть дословные цитаты из игр. Для Gen I–IV проверка выполняется командами `npm run database:verify-gen1`, `npm run database:verify-gen2`, `npm run database:verify-gen3` и `npm run database:verify-gen4`.
+`quote.ru` и `quote.en` — оригинальные короткие фактические подсказки Pokedle. Они должны описывать реальные узнаваемые особенности Pokémon. Это не обязательно дословные цитаты из игр или официальных Pokédex entries.
 
 ## CARD
 
-Поле `assets.card` содержит прямую ссылку на изображение реальной Pokémon TCG-карты или локальный путь. Новые Gen II записи импортируются с `card: null`: владелец проекта самостоятельно выбирает и добавляет карточки через настройки или ручной JSON-импорт. CARD выбирает только виды с заполненным `assets.card`.
+`assets.card` содержит прямую ссылку на изображение реальной Pokémon TCG-карты или локальный путь. CARD выбирает только записи с заполненным `assets.card`. Текущий пул — **493 вида поколений I–IV**; для поколений V–IX карты пока не назначены.
 
-## Generation II
+## Синхронизация поколений
 
-Для добавления #0152–0251 выполни:
-
-```powershell
+```bash
 npm run database:sync-gen2
-npm run database:validate
-npm run database:verify-gen2
-npm run database:verify-gen1
-```
-
-Русские имена и редакционные подсказки для всех 100 видов находятся в `database/generation-2-content.json`. Технические характеристики, способности, типы, эволюции и artwork синхронизируются из PokéAPI. Скрипт объединяет новые данные с текущей базой и сохраняет Gen I, его фактические подсказки и вручную назначенные карточки. Подробности и правила — `database/GENERATION-2-PREP.md`.
-
-## Generation IV
-
-Для добавления #0387–0493 после полного каталога #001–386 выполни:
-
-```powershell
+npm run database:sync-gen3
 npm run database:sync-gen4
-npm run database:validate
-npm run database:verify-gen4
-npm run database:verify-gen3
-npm run database:verify-gen2
-npm run database:verify-gen1
-npm run database:validate -- --assets
+npm run database:sync-gen5
+npm run database:sync-gen6
+npm run database:sync-gen7
+npm run database:sync-gen8
+npm run database:sync-gen9
 ```
 
-Файл `database/generation-4-content.json` содержит официальные русские написания, английские имена и редакционные двуязычные DESCRIPTION для 107 видов. Технические данные, локальные иконки, силуэты, artwork и эволюции загружаются из PokéAPI. Карточки не скачиваются и не назначаются: все новые записи получают `assets.card: null`, а уже назначенные карточки предыдущих поколений сохраняются. Подробности — `database/GENERATION-4-PREP.md`.
-
-## Общая синхронизация
-
-`npm run database:sync` выполняет общую синхронизацию по диапазону #001–1025 и может использовать TCGdex для поиска карт. Для добавления поколений без автоматического поиска карточек используй отдельные команды `npm run database:sync-gen2`, `npm run database:sync-gen3` или `npm run database:sync-gen4`.
+Подробности импорта, источники данных и prerequisites находятся в `GENERATION-2-PREP.md` … `GENERATION-9-PREP.md`. Скрипты синхронизации сохраняют существующие записи и назначенные вручную карточки; они используют кэш JSON-ответов в `.sync-cache/json`.
 
 ## Проверки
 
-```powershell
+```bash
 npm run database:validate
 npm run database:validate -- --assets
 npm run database:verify-gen1
 npm run database:verify-gen2
 npm run database:verify-gen3
 npm run database:verify-gen4
-npm run lint
-npm test
+npm run database:verify-gen5
+npm run database:verify-gen6
+npm run database:verify-gen7
+npm run database:verify-gen8
+npm run database:verify-gen9
 ```
+
+`--assets` проверяет наличие локальных файлов, но не скачивает и не проверяет внешние URL. `verify-gen2` … `verify-gen9` проверяют полноту соответствующего диапазона National Dex и наличие curated двуязычных подсказок. `verify-gen1` проверяет 151 запись Gen I и их двуязычные фактические подсказки; для строгой проверки Dex-диапазона Gen I используй `node scripts/validate-data.mjs --strict-generation=1`.
+
+## Ручные карточки
+
+Добавьте нужные строки в `database/manual-card-links.json`, затем выполните:
+
+```bash
+npm run database:import-manual-cards
+```
+
+Владелец проекта должен выбирать только реальные изображения TCG. Не подменяйте карточки обычными спрайтами или artwork.

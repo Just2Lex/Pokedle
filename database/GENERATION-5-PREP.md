@@ -1,5 +1,7 @@
 # Generation V integration (#494–649)
 
+> **Статус на 2026-12-30:** это историческая инструкция импорта поколения, а не список ещё не выполненных задач. Диапазон этого поколения уже присутствует в каноническом `database/pokemon.json`. Для текущего состояния см. [`../docs/PROJECT_STATUS.md`](../docs/PROJECT_STATUS.md) и [`../docs/DATABASE.md`](../docs/DATABASE.md). Не запускайте sync повторно без конкретной причины и проверки diff.
+
 Generation V adds 156 base species to the canonical `database/pokemon.json` catalogue. The editorial file `database/generation-5-content.json` contains the project-supplied Russian names, canonical English names and species slugs, curated Pokedle habitat classifications, and original bilingual factual clues for National Dex #0494–0649.
 
 ## Import

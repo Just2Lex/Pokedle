@@ -1,5 +1,7 @@
 # Generation III integration (#252–386)
 
+> **Статус на 2026-12-30:** это историческая инструкция импорта поколения, а не список ещё не выполненных задач. Диапазон этого поколения уже присутствует в каноническом `database/pokemon.json`. Для текущего состояния см. [`../docs/PROJECT_STATUS.md`](../docs/PROJECT_STATUS.md) и [`../docs/DATABASE.md`](../docs/DATABASE.md). Не запускайте sync повторно без конкретной причины и проверки diff.
+
 This project uses `database/pokemon.json` as the canonical catalogue. Generation III is imported by merging National Dex #252–386 into the existing #001–251 catalogue.
 
 ## Content

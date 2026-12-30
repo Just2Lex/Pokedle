@@ -1,5 +1,7 @@
 # Generation VI import (#650–721)
 
+> **Статус на 2026-12-30:** это историческая инструкция импорта поколения, а не список ещё не выполненных задач. Диапазон этого поколения уже присутствует в каноническом `database/pokemon.json`. Для текущего состояния см. [`../docs/PROJECT_STATUS.md`](../docs/PROJECT_STATUS.md) и [`../docs/DATABASE.md`](../docs/DATABASE.md). Не запускайте sync повторно без конкретной причины и проверки diff.
+
 This update adds the 72 base-species entries from Kalos / Generation VI to Pokedle.
 
 ## Prerequisites
