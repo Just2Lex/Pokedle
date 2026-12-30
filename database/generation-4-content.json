@@ -1,0 +1,1714 @@
+[
+  {
+    "nationalDex": 387,
+    "slug": "turtwig",
+    "nameRu": "Тортвиг",
+    "nameEn": "Turtwig",
+    "quote": {
+      "ru": "Панцирь на его спине состоит из почвы. Когда он здоров, эта земля становится влажной и упругой.",
+      "en": "The shell on its back is made of soil. When it is healthy, the earth feels moist and firm.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 388,
+    "slug": "grotle",
+    "nameRu": "Гротл",
+    "nameEn": "Grotle",
+    "quote": {
+      "ru": "Он живёт возле чистых источников и носит на спине маленькие деревца, которые могут прижиться после пересадки.",
+      "en": "It lives near clean water and carries small trees on its back that can take root when replanted.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 389,
+    "slug": "torterra",
+    "nameRu": "Тортерра",
+    "nameEn": "Torterra",
+    "quote": {
+      "ru": "Маленькие покемоны иногда устраивают гнёзда на его широкой спине, похожей на участок земли с деревом.",
+      "en": "Small Pokémon sometimes make nests on its broad back, which resembles a patch of land with a tree.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 390,
+    "slug": "chimchar",
+    "nameRu": "Чимчар",
+    "nameEn": "Chimchar",
+    "quote": {
+      "ru": "Пламя на его хвосте поддерживается газом, который вырабатывает его организм, поэтому оно не гаснет даже под дождём.",
+      "en": "The flame on its tail is fueled by gas produced inside its body, so rain does not put it out.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 391,
+    "slug": "monferno",
+    "nameRu": "Монферно",
+    "nameEn": "Monferno",
+    "quote": {
+      "ru": "Яркость пламени на хвосте помогает ему демонстрировать силу и отпугивать соперников.",
+      "en": "It uses the brightness of the flame on its tail to display its strength and intimidate rivals.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 392,
+    "slug": "infernape",
+    "nameRu": "Инфернейп",
+    "nameEn": "Infernape",
+    "quote": {
+      "ru": "Он сочетает удары руками и ногами, а огненная корона на голове подчёркивает его боевой стиль.",
+      "en": "It combines punches and kicks, while the fiery crest on its head is a hallmark of its fighting style.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 393,
+    "slug": "piplup",
+    "nameRu": "Пиплап",
+    "nameEn": "Piplup",
+    "quote": {
+      "ru": "Он очень гордый и не любит принимать пищу от людей, поэтому ему бывает трудно сблизиться с тренером.",
+      "en": "It is very proud and dislikes accepting food from people, which can make bonding with a Trainer difficult.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 394,
+    "slug": "prinplup",
+    "nameRu": "Принплап",
+    "nameEn": "Prinplup",
+    "quote": {
+      "ru": "Каждая особь предпочитает жить отдельно и считает себя главной, поэтому эти покемоны редко держатся вместе.",
+      "en": "Each one prefers to live alone and considers itself the leader, so they rarely stay together.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 395,
+    "slug": "empoleon",
+    "nameRu": "Эмполеон",
+    "nameEn": "Empoleon",
+    "quote": {
+      "ru": "Размер трёх рогов на его голове отражает положение в группе: самый крупный рог принадлежит лидеру.",
+      "en": "The size of the three horns on its head reflects its standing in a group; the leader has the largest one.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 396,
+    "slug": "starly",
+    "nameRu": "Старли",
+    "nameEn": "Starly",
+    "quote": {
+      "ru": "В одиночку он довольно слаб, поэтому обычно собирается с сородичами в шумные стаи.",
+      "en": "It is rather weak on its own, so it usually gathers with others in noisy flocks.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 397,
+    "slug": "staravia",
+    "nameRu": "Старавия",
+    "nameEn": "Staravia",
+    "quote": {
+      "ru": "Он постоянно ищет сородичей и собирается с ними в стаи, хотя внутри группы нередко возникают споры.",
+      "en": "It is always looking for others of its kind and forms flocks, although disputes often break out within them.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 398,
+    "slug": "staraptor",
+    "nameRu": "Стараптор",
+    "nameEn": "Staraptor",
+    "quote": {
+      "ru": "Его крылья настолько сильны, что он способен лететь, удерживая в когтях небольшого покемона.",
+      "en": "Its wings are so strong that it can fly while gripping a small Pokémon in its claws.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 399,
+    "slug": "bidoof",
+    "nameRu": "Бидуф",
+    "nameEn": "Bidoof",
+    "quote": {
+      "ru": "Его передние зубы растут постоянно, поэтому он грызёт брёвна и камни, чтобы стачивать их.",
+      "en": "Its front teeth keep growing, so it gnaws on logs and rocks to wear them down.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 400,
+    "slug": "bibarel",
+    "nameRu": "Бибарел",
+    "nameEn": "Bibarel",
+    "quote": {
+      "ru": "Он строит плотины из веток и грязи, создавая запруды, в которых может жить целая колония.",
+      "en": "It builds dams from branches and mud, creating pools where an entire colony can live.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 401,
+    "slug": "kricketot",
+    "nameRu": "Крикетот",
+    "nameEn": "Kricketot",
+    "quote": {
+      "ru": "Когда он трёт усики друг о друга, раздаётся звонкий звук, напоминающий короткую музыкальную ноту.",
+      "en": "When it rubs its antennae together, it makes a clear sound resembling a short musical note.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 402,
+    "slug": "kricketune",
+    "nameRu": "Крикетун",
+    "nameEn": "Kricketune",
+    "quote": {
+      "ru": "Он создаёт мелодии, вибрируя надрезами на своих усах, и может менять звучание движениями тела.",
+      "en": "It creates melodies by vibrating the notches on its antennae and can alter the sound with its movements.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 403,
+    "slug": "shinx",
+    "nameRu": "Шинкс",
+    "nameEn": "Shinx",
+    "quote": {
+      "ru": "Его мех вырабатывает электричество и вспыхивает, когда он чувствует опасность или готовится атаковать.",
+      "en": "Its fur generates electricity and glows when it senses danger or prepares to attack.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 404,
+    "slug": "luxio",
+    "nameRu": "Лаксио",
+    "nameEn": "Luxio",
+    "quote": {
+      "ru": "Когти на передних лапах проводят электричество и помогают ему обездвиживать добычу прикосновением.",
+      "en": "The claws on its front paws conduct electricity and help it paralyze prey with a touch.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 405,
+    "slug": "luxray",
+    "nameRu": "Лаксрэй",
+    "nameEn": "Luxray",
+    "quote": {
+      "ru": "Он способен видеть сквозь предметы благодаря особому зрению, поэтому его взгляд помогает находить спрятавшихся существ.",
+      "en": "It can see through objects with its special vision, allowing it to find creatures hidden from view.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 406,
+    "slug": "budew",
+    "nameRu": "Бадью",
+    "nameEn": "Budew",
+    "quote": {
+      "ru": "Зимой его бутон закрывается, а весной раскрывается и начинает рассеивать пыльцу.",
+      "en": "Its bud closes during winter, then opens in spring and begins releasing pollen.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 407,
+    "slug": "roserade",
+    "nameRu": "Розрейд",
+    "nameEn": "Roserade",
+    "quote": {
+      "ru": "В каждом из его букетов скрыты хлысты с шипами и ядом, которыми он атакует противника.",
+      "en": "Each of its bouquets conceals thorned, poisonous whips that it uses to attack its opponents.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 408,
+    "slug": "cranidos",
+    "nameRu": "Кранидос",
+    "nameEn": "Cranidos",
+    "quote": {
+      "ru": "Его твёрдый костяной лоб приспособлен для таранов: им он способен ломать деревья и крушить камни.",
+      "en": "Its hard, bony forehead is built for headbutts that can break trees and smash rocks.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rough-terrain"
+  },
+  {
+    "nationalDex": 409,
+    "slug": "rampardos",
+    "nameRu": "Рэмпардос",
+    "nameEn": "Rampardos",
+    "quote": {
+      "ru": "Он разгоняется и бьёт противника лбом; его череп настолько прочен, что выдерживает мощные столкновения.",
+      "en": "It charges and rams opponents with its forehead; its skull is so tough that it withstands tremendous impacts.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rough-terrain"
+  },
+  {
+    "nationalDex": 410,
+    "slug": "shieldon",
+    "nameRu": "Шилдон",
+    "nameEn": "Shieldon",
+    "quote": {
+      "ru": "Костяной щит на его лбу служит надёжной защитой, хотя сам он предпочитает избегать столкновений.",
+      "en": "The bony shield on its forehead provides strong protection, although it prefers to avoid confrontations.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 411,
+    "slug": "bastiodon",
+    "nameRu": "Бастиодон",
+    "nameEn": "Bastiodon",
+    "quote": {
+      "ru": "При опасности стадо выстраивается щитами наружу, укрывая детёнышей в центре живой стены.",
+      "en": "When danger approaches, the herd forms a wall of shields around its young.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 412,
+    "slug": "burmy",
+    "nameRu": "Бурми",
+    "nameEn": "Burmy",
+    "quote": {
+      "ru": "Он маскируется, собирая вокруг тела листья, песок или мусор — материал зависит от места, где он живёт.",
+      "en": "It camouflages itself with leaves, sand, or scraps, depending on the place where it lives.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 413,
+    "slug": "wormadam",
+    "nameRu": "Вормадам",
+    "nameEn": "Wormadam",
+    "quote": {
+      "ru": "После эволюции её покров становится частью тела; его вид зависит от того, где Бурми находился раньше.",
+      "en": "After evolving, its cloak becomes part of its body; its form depends on where Burmy was beforehand.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 414,
+    "slug": "mothim",
+    "nameRu": "Мотим",
+    "nameEn": "Mothim",
+    "quote": {
+      "ru": "Он не строит постоянного гнезда и перелетает с места на место в поисках цветочной пыльцы.",
+      "en": "It does not build a permanent nest and travels from place to place in search of flower pollen.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 415,
+    "slug": "combee",
+    "nameRu": "Комби",
+    "nameEn": "Combee",
+    "quote": {
+      "ru": "Его тело состоит из трёх соединённых пчёл, которые вместе собирают нектар и делают мёд.",
+      "en": "Its body is made of three joined bees that work together to gather nectar and make honey.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 416,
+    "slug": "vespiquen",
+    "nameRu": "Веспиквен",
+    "nameEn": "Vespiquen",
+    "quote": {
+      "ru": "В её брюшке находятся ячейки для личинок, а подчинённые выполняют разные задачи по её команде.",
+      "en": "Its abdomen contains cells for larvae, while its underlings perform different tasks at its command.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 417,
+    "slug": "pachirisu",
+    "nameRu": "Пачирису",
+    "nameEn": "Pachirisu",
+    "quote": {
+      "ru": "Он накапливает электричество в защёчных мешочках и может передавать заряд другим особям.",
+      "en": "It stores electricity in its cheek pouches and can pass the charge to others of its kind.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 418,
+    "slug": "buizel",
+    "nameRu": "Буизел",
+    "nameEn": "Buizel",
+    "quote": {
+      "ru": "Два хвоста вращаются как винт и помогают ему быстро плыть, а плавательный мешок удерживает голову над водой.",
+      "en": "Its two tails spin like a propeller to help it swim quickly, while its flotation sac keeps its head above water.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 419,
+    "slug": "floatzel",
+    "nameRu": "Флоатзель",
+    "nameEn": "Floatzel",
+    "quote": {
+      "ru": "Надувной мешок на шее помогает ему держаться на воде, пока он преследует добычу.",
+      "en": "The inflatable sac around its neck keeps it afloat while it pursues prey.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 420,
+    "slug": "cherubi",
+    "nameRu": "Чераби",
+    "nameEn": "Cherubi",
+    "quote": {
+      "ru": "Маленький плод на его теле постепенно бледнеет, отдавая питательные вещества основному плоду.",
+      "en": "The small fruit on its body gradually loses color as it transfers nutrients to the larger fruit.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 421,
+    "slug": "cherrim",
+    "nameRu": "Черрим",
+    "nameEn": "Cherrim",
+    "quote": {
+      "ru": "В солнечную погоду он раскрывает лепестки, а в пасмурные дни снова сворачивается в бутон.",
+      "en": "It opens its petals in sunny weather and folds back into a bud on cloudy days.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 422,
+    "slug": "shellos",
+    "nameRu": "Шеллос",
+    "nameEn": "Shellos",
+    "quote": {
+      "ru": "Его окраска и внешний вид различаются в зависимости от того, у какого побережья он обитает.",
+      "en": "Its colors and appearance differ depending on which coastline it inhabits.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 423,
+    "slug": "gastrodon",
+    "nameRu": "Гастродон",
+    "nameEn": "Gastrodon",
+    "quote": {
+      "ru": "Он оставляет за собой след из слизи, а его окраска меняется в зависимости от побережья, где он живёт.",
+      "en": "It leaves a trail of slime, and its colors vary with the coastline where it lives.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 424,
+    "slug": "ambipom",
+    "nameRu": "Амбипом",
+    "nameEn": "Ambipom",
+    "quote": {
+      "ru": "Два хвоста с ладонями заменяют ему руки; приветствуя сородичей, он обнимает их обоими хвостами.",
+      "en": "Its two hand-tipped tails act like arms; it greets others of its kind by embracing them with both.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 425,
+    "slug": "drifloon",
+    "nameRu": "Дрифлун",
+    "nameEn": "Drifloon",
+    "quote": {
+      "ru": "Его принимают за воздушный шар, но легенды предупреждают: он может увести за собой детей, схвативших его за верёвочку.",
+      "en": "It is mistaken for a balloon, but legends warn that it may carry away children who grab its string.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 426,
+    "slug": "drifblim",
+    "nameRu": "Дрифблим",
+    "nameEn": "Drifblim",
+    "quote": {
+      "ru": "Его называют призрачным воздушным кораблём: сильные порывы ветра могут унести его далеко от привычных мест.",
+      "en": "It is called a ghostly airship; strong winds can carry it far from the places it usually visits.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 427,
+    "slug": "buneary",
+    "nameRu": "Бунири",
+    "nameEn": "Buneary",
+    "quote": {
+      "ru": "Одно ухо обычно свёрнуто; если он чувствует угрозу, то резко распрямляет его и наносит удар.",
+      "en": "One ear is usually rolled up; when it senses danger, it snaps the ear straight to strike.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 428,
+    "slug": "lopunny",
+    "nameRu": "Лопанни",
+    "nameEn": "Lopunny",
+    "quote": {
+      "ru": "Он избегает лишних схваток, но при необходимости наносит быстрые и мощные удары сильными ногами.",
+      "en": "It avoids unnecessary fights, but can deliver fast, powerful kicks with its strong legs when needed.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 429,
+    "slug": "mismagius",
+    "nameRu": "Мисмагиус",
+    "nameEn": "Mismagius",
+    "quote": {
+      "ru": "Его крики похожи на заклинания и способны вызывать у слушателей головную боль или странные видения.",
+      "en": "Its cries resemble incantations and can cause headaches or strange visions in those who hear them.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 430,
+    "slug": "honchkrow",
+    "nameRu": "Хончкроу",
+    "nameEn": "Honchkrow",
+    "quote": {
+      "ru": "Его называют боссом ночи: другие вороны собираются по его приказу и приносят ему пищу.",
+      "en": "It is known as the boss of the night; other crows gather at its command and bring it food.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 431,
+    "slug": "glameow",
+    "nameRu": "Глеймяу",
+    "nameEn": "Glameow",
+    "quote": {
+      "ru": "Его хвост закручивается пружиной, а настроение может резко меняться даже без очевидной причины.",
+      "en": "Its tail curls like a spring, and its mood can change suddenly for no obvious reason.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 432,
+    "slug": "purugly",
+    "nameRu": "Парагли",
+    "nameEn": "Purugly",
+    "quote": {
+      "ru": "Он обматывает тело хвостом, чтобы казаться крупнее, и без колебаний занимает чужое место.",
+      "en": "It wraps its tail around itself to look larger and readily takes over places occupied by others.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 433,
+    "slug": "chingling",
+    "nameRu": "Чинглинг",
+    "nameEn": "Chingling",
+    "quote": {
+      "ru": "Внутри его тела находится сфера, которая дребезжит при прыжках и издаёт высокий звон.",
+      "en": "A small orb inside its body rattles when it jumps, producing a high-pitched ringing sound.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 434,
+    "slug": "stunky",
+    "nameRu": "Станки",
+    "nameEn": "Stunky",
+    "quote": {
+      "ru": "При опасности он поворачивается к противнику задом и выпускает едкую жидкость с резким запахом.",
+      "en": "When threatened, it turns its back to an opponent and sprays a foul-smelling, corrosive liquid.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rough-terrain"
+  },
+  {
+    "nationalDex": 435,
+    "slug": "skuntank",
+    "nameRu": "Скантанк",
+    "nameEn": "Skuntank",
+    "quote": {
+      "ru": "Он атакует струёй едкой жидкости из-под хвоста; её запах настолько сильный, что способен отпугнуть врагов.",
+      "en": "It attacks with a stream of corrosive liquid from beneath its tail; the smell is strong enough to repel enemies.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rough-terrain"
+  },
+  {
+    "nationalDex": 436,
+    "slug": "bronzor",
+    "nameRu": "Бронзор",
+    "nameEn": "Bronzor",
+    "quote": {
+      "ru": "Его гладкая металлическая поверхность не отражает лицо смотрящего, хотя древние люди использовали такие предметы как зеркала.",
+      "en": "Its smooth metal surface does not show the viewer’s face, although ancient people used objects like it as mirrors.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "cave"
+  },
+  {
+    "nationalDex": 437,
+    "slug": "bronzong",
+    "nameRu": "Бронзонг",
+    "nameEn": "Bronzong",
+    "quote": {
+      "ru": "В древности люди считали его посланником дождя и связывали его появление с богатым урожаем.",
+      "en": "In ancient times, people regarded it as a bringer of rain and associated its arrival with plentiful harvests.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "cave"
+  },
+  {
+    "nationalDex": 438,
+    "slug": "bonsly",
+    "nameRu": "Бонслай",
+    "nameEn": "Bonsly",
+    "quote": {
+      "ru": "Он выглядит так, будто плачет, но на самом деле выделяет через глаза лишнюю влагу из своего тела.",
+      "en": "It looks as though it is crying, but the liquid from its eyes is actually excess moisture leaving its body.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 439,
+    "slug": "mime-jr",
+    "nameRu": "Майм-Джуниор",
+    "nameEn": "Mime Jr.",
+    "quote": {
+      "ru": "Он наблюдает за людьми и повторяет их движения, пытаясь освоить искусство пантомимы.",
+      "en": "It watches people and imitates their movements as it tries to learn the art of mime.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 440,
+    "slug": "happiny",
+    "nameRu": "Хаппини",
+    "nameEn": "Happiny",
+    "quote": {
+      "ru": "Он носит в сумке круглый камень и с радостью предлагает его тем, кто ему нравится.",
+      "en": "It carries a round stone in its pouch and happily offers it to those it likes.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 441,
+    "slug": "chatot",
+    "nameRu": "Чатот",
+    "nameEn": "Chatot",
+    "quote": {
+      "ru": "Он настолько точно копирует человеческую речь, что способен повторять слова и фразы, услышанные от окружающих.",
+      "en": "It imitates human speech so accurately that it can repeat words and phrases it has heard from others.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 442,
+    "slug": "spiritomb",
+    "nameRu": "Спиритум",
+    "nameEn": "Spiritomb",
+    "quote": {
+      "ru": "Внутри ключевого камня заключены 108 духов, объединённых в одно существо и не способных покинуть заточение.",
+      "en": "A keystone contains 108 spirits bound together as one being, unable to leave their confinement.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 443,
+    "slug": "gible",
+    "nameRu": "Гибл",
+    "nameEn": "Gible",
+    "quote": {
+      "ru": "Он любит тепло пещер и нередко кусает всё, что приближается к его огромной пасти.",
+      "en": "It likes the warmth of caves and often bites anything that comes close to its large mouth.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "cave"
+  },
+  {
+    "nationalDex": 444,
+    "slug": "gabite",
+    "nameRu": "Габайт",
+    "nameEn": "Gabite",
+    "quote": {
+      "ru": "Он собирает драгоценные камни и прячет блестящие находки в своём логове.",
+      "en": "It collects precious stones and hides its glittering finds in its den.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "cave"
+  },
+  {
+    "nationalDex": 445,
+    "slug": "garchomp",
+    "nameRu": "Гарчомп",
+    "nameEn": "Garchomp",
+    "quote": {
+      "ru": "Когда он складывает тело и крылья, его силуэт напоминает реактивный самолёт, а скорость полёта становится огромной.",
+      "en": "When it streamlines its body and wings, its shape resembles a jet and it can fly at tremendous speed.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "cave"
+  },
+  {
+    "nationalDex": 446,
+    "slug": "munchlax",
+    "nameRu": "Манчлакс",
+    "nameEn": "Munchlax",
+    "quote": {
+      "ru": "Он постоянно ищет еду и прячет запасы под своей густой шерстью, иногда забывая о них.",
+      "en": "It is always looking for food and hides supplies beneath its thick fur, sometimes forgetting about them.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 447,
+    "slug": "riolu",
+    "nameRu": "Риолу",
+    "nameEn": "Riolu",
+    "quote": {
+      "ru": "Он воспринимает ауру окружающих и по её изменениям чувствует эмоции и состояние живых существ.",
+      "en": "It senses the auras of those around it and can read their emotions and condition from changes in them.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 448,
+    "slug": "lucario",
+    "nameRu": "Лукарио",
+    "nameEn": "Lucario",
+    "quote": {
+      "ru": "Он способен ощущать ауру на большом расстоянии и использовать её, чтобы предугадывать движения противника.",
+      "en": "It can sense auras over great distances and use them to anticipate an opponent’s movements.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 449,
+    "slug": "hippopotas",
+    "nameRu": "Гиппопотас",
+    "nameEn": "Hippopotas",
+    "quote": {
+      "ru": "Он покрыт песком и часто закапывается в него, оставляя снаружи только ноздри и глаза.",
+      "en": "It is coated in sand and often buries itself, leaving only its nostrils and eyes exposed.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rough-terrain"
+  },
+  {
+    "nationalDex": 450,
+    "slug": "hippowdon",
+    "nameRu": "Гипподон",
+    "nameEn": "Hippowdon",
+    "quote": {
+      "ru": "Он выпускает песок из отверстий на спине и лапах, поднимая вокруг себя мощные песчаные вихри.",
+      "en": "It releases sand through openings on its back and legs, raising powerful sand whirlwinds around itself.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rough-terrain"
+  },
+  {
+    "nationalDex": 451,
+    "slug": "skorupi",
+    "nameRu": "Скорупи",
+    "nameEn": "Skorupi",
+    "quote": {
+      "ru": "Он хватает добычу клешнями и впрыскивает яд из хвоста, после чего ждёт, пока жертва ослабеет.",
+      "en": "It grabs prey with its claws and injects poison from its tail, then waits for the victim to weaken.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rough-terrain"
+  },
+  {
+    "nationalDex": 452,
+    "slug": "drapion",
+    "nameRu": "Драпион",
+    "nameEn": "Drapion",
+    "quote": {
+      "ru": "Его панцирь чрезвычайно прочен, а мощные клешни способны раздавить даже автомобиль.",
+      "en": "Its shell is extremely tough, and its powerful claws can crush even a car.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rough-terrain"
+  },
+  {
+    "nationalDex": 453,
+    "slug": "croagunk",
+    "nameRu": "Кроганк",
+    "nameEn": "Croagunk",
+    "quote": {
+      "ru": "Он хранит яд в защёчных мешочках и выпускает его через пальцы, чтобы ослабить противника.",
+      "en": "It stores poison in its cheek sacs and releases it through its fingers to weaken an opponent.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 454,
+    "slug": "toxicroak",
+    "nameRu": "Токсикроук",
+    "nameEn": "Toxicroak",
+    "quote": {
+      "ru": "Ядовитая железа на его горле вырабатывает токсин, который он вводит в противника костяным шипом.",
+      "en": "A poison sac in its throat produces toxin that it injects into opponents with a bony spike.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 455,
+    "slug": "carnivine",
+    "nameRu": "Карнивайн",
+    "nameEn": "Carnivine",
+    "quote": {
+      "ru": "Он заманивает добычу сладким запахом слюны и захлопывает огромные челюсти, когда жертва приближается.",
+      "en": "It lures prey with the sweet scent of its saliva and snaps its huge jaws shut when the target approaches.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 456,
+    "slug": "finneon",
+    "nameRu": "Финнеон",
+    "nameEn": "Finneon",
+    "quote": {
+      "ru": "Его хвостовые плавники мерцают на свету, из-за чего его называют рыбой-бабочкой.",
+      "en": "Its tail fins shimmer in the light, earning it the nickname of the butterfly fish.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 457,
+    "slug": "lumineon",
+    "nameRu": "Люминеон",
+    "nameEn": "Lumineon",
+    "quote": {
+      "ru": "Он передвигается по морскому дну с помощью грудных плавников, похожих на крылья бабочки.",
+      "en": "It moves along the seafloor using pectoral fins that resemble butterfly wings.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 458,
+    "slug": "mantyke",
+    "nameRu": "Мантайк",
+    "nameEn": "Mantyke",
+    "quote": {
+      "ru": "Он часто плавает рядом с реморейдами, которые держатся возле его широких крыльев.",
+      "en": "It often swims alongside Remoraid, which stay close to its broad wings.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 459,
+    "slug": "snover",
+    "nameRu": "Сноувер",
+    "nameEn": "Snover",
+    "quote": {
+      "ru": "На его ветвях растут ягоды, похожие на снежные шишки; на фоне заснеженных склонов они почти незаметны.",
+      "en": "Berries resembling snow cones grow on its branches; against snowy slopes, they are almost impossible to spot.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 460,
+    "slug": "abomasnow",
+    "nameRu": "Абомасноу",
+    "nameEn": "Abomasnow",
+    "quote": {
+      "ru": "Он обитает в заснеженных горах и может поднимать метели мощными взмахами рук.",
+      "en": "It lives in snowy mountains and can raise blizzards with powerful swings of its arms.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 461,
+    "slug": "weavile",
+    "nameRu": "Вивайл",
+    "nameEn": "Weavile",
+    "quote": {
+      "ru": "Они охотятся группами и оставляют друг другу условные знаки на деревьях и льду.",
+      "en": "They hunt in groups and leave coded marks for one another on trees and ice.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 462,
+    "slug": "magnezone",
+    "nameRu": "Магнезон",
+    "nameEn": "Magnezone",
+    "quote": {
+      "ru": "Он возникает при особой эволюции Магнетона и управляет сильным магнитным полем.",
+      "en": "It evolves from Magneton under special conditions and controls a powerful magnetic field.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 463,
+    "slug": "lickilicky",
+    "nameRu": "Ликилики",
+    "nameEn": "Lickilicky",
+    "quote": {
+      "ru": "Его длинный язык может обхватывать предметы, а липкая слюна помогает удерживать добычу.",
+      "en": "Its long tongue can wrap around objects, while sticky saliva helps it hold on to prey.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 464,
+    "slug": "rhyperior",
+    "nameRu": "Райпериор",
+    "nameEn": "Rhyperior",
+    "quote": {
+      "ru": "Он закладывает камни в отверстия на ладонях и выстреливает ими с огромной силой.",
+      "en": "It loads rocks into holes in its palms and fires them with tremendous force.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 465,
+    "slug": "tangrowth",
+    "nameRu": "Тэнгроут",
+    "nameEn": "Tangrowth",
+    "quote": {
+      "ru": "Его тело скрыто под густыми лианами, которые быстро отрастают даже после того, как их срезали.",
+      "en": "Its body is hidden beneath thick vines that quickly grow back even after being cut.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 466,
+    "slug": "electivire",
+    "nameRu": "Элективайр",
+    "nameEn": "Electivire",
+    "quote": {
+      "ru": "Он выпускает электрические разряды через хвосты; их напряжение может достигать 20 000 вольт.",
+      "en": "It sends electrical discharges through its tails, with voltage that can reach 20,000 volts.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 467,
+    "slug": "magmortar",
+    "nameRu": "Магмортар",
+    "nameEn": "Magmortar",
+    "quote": {
+      "ru": "Его руки напоминают пушки: он выпускает из них огненные шары, раскаляя собственные конечности.",
+      "en": "Its arms resemble cannons: it fires fireballs from them, heating its own limbs in the process.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 468,
+    "slug": "togekiss",
+    "nameRu": "Тогекисс",
+    "nameEn": "Togekiss",
+    "quote": {
+      "ru": "Его появление связывают с местами, где царят мир и доброжелательность; конфликтов он старается избегать.",
+      "en": "Its presence is associated with places of peace and kindness, and it tries to avoid conflict.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 469,
+    "slug": "yanmega",
+    "nameRu": "Янмега",
+    "nameEn": "Yanmega",
+    "quote": {
+      "ru": "Его мощные крылья позволяют зависать в воздухе, а челюсти способны перекусить толстое бревно.",
+      "en": "Its powerful wings let it hover, and its jaws can bite through a thick log.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 470,
+    "slug": "leafeon",
+    "nameRu": "Лифеон",
+    "nameEn": "Leafeon",
+    "quote": {
+      "ru": "Он получает энергию от солнечного света почти как растение, а его тело пахнет свежей травой.",
+      "en": "It draws energy from sunlight much like a plant, and its body smells like fresh grass.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 471,
+    "slug": "glaceon",
+    "nameRu": "Глейсеон",
+    "nameEn": "Glaceon",
+    "quote": {
+      "ru": "Он охлаждает воздух вокруг себя, создавая ледяные кристаллы и снежные хлопья.",
+      "en": "It cools the air around itself, creating ice crystals and snowflakes.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 472,
+    "slug": "gliscor",
+    "nameRu": "Глайскор",
+    "nameEn": "Gliscor",
+    "quote": {
+      "ru": "Он бесшумно парит в ночном воздухе, а затем хватает добычу хвостом и впрыскивает яд.",
+      "en": "It glides silently through the night, then grabs prey with its tail and injects poison.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rough-terrain"
+  },
+  {
+    "nationalDex": 473,
+    "slug": "mamoswine",
+    "nameRu": "Мамосвайн",
+    "nameEn": "Mamoswine",
+    "quote": {
+      "ru": "Его клыки сделаны изо льда; этот древний вид считался вымершим, пока его не обнаружили вновь.",
+      "en": "Its tusks are made of ice; this ancient species was thought extinct until it was discovered again.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 474,
+    "slug": "porygon-z",
+    "nameRu": "Поригон-Z",
+    "nameEn": "Porygon-Z",
+    "quote": {
+      "ru": "Его программное обеспечение изменили ради путешествий в другие измерения, но обновление пошло не по плану.",
+      "en": "Its software was altered for travel between dimensions, but the update did not go as intended.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 475,
+    "slug": "gallade",
+    "nameRu": "Галлейд",
+    "nameEn": "Gallade",
+    "quote": {
+      "ru": "Он сражается клинками на локтях и использует их прежде всего для защиты тех, кто ему дорог.",
+      "en": "It fights with blades on its elbows and uses them above all to protect those dear to it.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 476,
+    "slug": "probopass",
+    "nameRu": "Пробопасс",
+    "nameEn": "Probopass",
+    "quote": {
+      "ru": "Он управляет тремя маленькими магнитными частями, которые двигаются вокруг его основного тела.",
+      "en": "It controls three small magnetic units that move around its main body.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 477,
+    "slug": "dusknoir",
+    "nameRu": "Даскнуар",
+    "nameEn": "Dusknoir",
+    "quote": {
+      "ru": "Он получает сигналы из мира духов и, согласно легендам, может уносить души туда, откуда они пришли.",
+      "en": "It receives signals from the spirit world and, according to legend, can carry souls back where they belong.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 478,
+    "slug": "froslass",
+    "nameRu": "Фросласс",
+    "nameEn": "Froslass",
+    "quote": {
+      "ru": "Легенды связывают его с духом женщины, погибшей в снежной горе; он замораживает добычу ледяным дыханием.",
+      "en": "Legends connect it to the spirit of a woman lost in a snowy mountain; it freezes prey with icy breath.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 479,
+    "slug": "rotom",
+    "nameRu": "Ротом",
+    "nameEn": "Rotom",
+    "quote": {
+      "ru": "Он способен вселяться в бытовые приборы, меняя форму и используя особенности каждого устройства.",
+      "en": "It can possess household appliances, changing its form and using each device’s functions.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 480,
+    "slug": "uxie",
+    "nameRu": "Юкси",
+    "nameEn": "Uxie",
+    "quote": {
+      "ru": "Его называют существом, даровавшим людям знания; считается, что взгляд на него может стереть память.",
+      "en": "It is said to have given knowledge to humankind, and legend claims that looking at it can erase memories.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 481,
+    "slug": "mesprit",
+    "nameRu": "Месприт",
+    "nameEn": "Mesprit",
+    "quote": {
+      "ru": "Его называют существом, даровавшим людям эмоции; легенды связывают его с душой и чувствами.",
+      "en": "It is said to have given emotions to humankind, and legends connect it with the soul and feelings.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 482,
+    "slug": "azelf",
+    "nameRu": "Азелф",
+    "nameEn": "Azelf",
+    "quote": {
+      "ru": "Его считают существом, даровавшим людям силу воли; он символизирует решимость и внутреннюю силу.",
+      "en": "It is said to have given willpower to humankind and represents determination and inner strength.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 483,
+    "slug": "dialga",
+    "nameRu": "Диалга",
+    "nameEn": "Dialga",
+    "quote": {
+      "ru": "Считается, что время начинает течь вместе с его сердцебиением, а его рёв способен искажать ход времени.",
+      "en": "Time is said to flow with its heartbeat, and its roar can distort the passage of time.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 484,
+    "slug": "palkia",
+    "nameRu": "Палкия",
+    "nameEn": "Palkia",
+    "quote": {
+      "ru": "Он управляет пространством и способен искажать его, открывая проходы между разными измерениями.",
+      "en": "It controls space and can distort it, opening passages between different dimensions.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 485,
+    "slug": "heatran",
+    "nameRu": "Хитран",
+    "nameEn": "Heatran",
+    "quote": {
+      "ru": "Его тело частично состоит из расплавленной стали, а лапы позволяют ему карабкаться по стенам и потолкам.",
+      "en": "Its body is partly made of molten steel, and its feet let it climb walls and ceilings.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 486,
+    "slug": "regigigas",
+    "nameRu": "Реджигигас",
+    "nameEn": "Regigigas",
+    "quote": {
+      "ru": "Согласно древней легенде, он переместил материки, потянув за собой огромные массы земли.",
+      "en": "According to an ancient legend, it moved continents by pulling enormous masses of land.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 487,
+    "slug": "giratina",
+    "nameRu": "Гиратина",
+    "nameEn": "Giratina",
+    "quote": {
+      "ru": "Его изгнали в Мир Искажений, где обычные законы пространства и времени действуют иначе.",
+      "en": "It was banished to the Distortion World, where the usual laws of space and time behave differently.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 488,
+    "slug": "cresselia",
+    "nameRu": "Кресселия",
+    "nameEn": "Cresselia",
+    "quote": {
+      "ru": "Перья, падающие с её крыльев, считаются источником приятных снов и защитой от кошмаров.",
+      "en": "The feathers that fall from its wings are believed to bring pleasant dreams and protect against nightmares.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 489,
+    "slug": "phione",
+    "nameRu": "Фиона",
+    "nameEn": "Phione",
+    "quote": {
+      "ru": "Он дрейфует в тёплых океанах и всегда стремится вернуться к месту, где появился на свет.",
+      "en": "It drifts through warm oceans and always seeks to return to the place where it was born.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 490,
+    "slug": "manaphy",
+    "nameRu": "Манафи",
+    "nameEn": "Manaphy",
+    "quote": {
+      "ru": "Он вылупляется из особого яйца и обладает необычайной способностью устанавливать эмоциональную связь.",
+      "en": "It hatches from a special egg and has an extraordinary ability to form emotional bonds.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 491,
+    "slug": "darkrai",
+    "nameRu": "Даркрай",
+    "nameEn": "Darkrai",
+    "quote": {
+      "ru": "Он способен погружать людей и Pokémon в глубокий сон и вызывать кошмары, хотя не всегда делает это намеренно.",
+      "en": "It can put people and Pokémon into deep sleep and cause nightmares, although it does not always do so intentionally.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 492,
+    "slug": "shaymin",
+    "nameRu": "Шеймин",
+    "nameEn": "Shaymin",
+    "quote": {
+      "ru": "Он очищает загрязнённый воздух и способен превращать бесплодную местность в цветущее поле.",
+      "en": "It purifies polluted air and can turn barren land into a field of flowers.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 493,
+    "slug": "arceus",
+    "nameRu": "Аркеус",
+    "nameEn": "Arceus",
+    "quote": {
+      "ru": "Согласно легендам, он появился из яйца ещё до сотворения вселенной и создал сам мир.",
+      "en": "According to legend, it emerged from an egg before the universe existed and created the world itself.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  }
+]

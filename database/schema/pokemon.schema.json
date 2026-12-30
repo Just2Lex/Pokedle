@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/dexday/database/pokemon.schema.json",
+  "title": "DexDay Pokémon entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "nationalDex",
+    "slug",
+    "name",
+    "type1",
+    "type2",
+    "habitat",
+    "colors",
+    "evolutionStage",
+    "evolutionLineId",
+    "heightM",
+    "weightKg",
+    "generation",
+    "assets",
+    "quote"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9]{4}$"
+    },
+    "nationalDex": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "slug": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ru",
+        "en"
+      ],
+      "properties": {
+        "ru": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "type1": {
+      "type": "string",
+      "minLength": 1
+    },
+    "type2": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "habitat": {
+      "type": "string",
+      "minLength": 1
+    },
+    "colors": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "evolutionStage": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "evolutionLineId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "heightM": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "weightKg": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "generation": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9
+    },
+    "ability": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "assets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "icon",
+        "silhouette",
+        "card",
+        "tcgCardId"
+      ],
+      "properties": {
+        "icon": {
+          "type": "string"
+        },
+        "silhouette": {
+          "type": "string"
+        },
+        "card": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Direct HTTPS image URL or a local /database-assets/cards/... path to a real Pokémon TCG card scan. Manual image URLs do not require a TCGdex ID."
+        },
+        "artwork": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tcgCardId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cardSource": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Pokemon.com",
+            "TCGdex",
+            "manual",
+            null
+          ],
+          "description": "Origin of the card image. Pokemon.com means the image was copied from the official Pokemon TCG card database; TCGdex means it was assigned from TCGdex; manual is an explicitly user-provided image URL or local path."
+        },
+        "cardPageUrl": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri",
+          "description": "Optional source card page URL for traceability. The card field must still contain a direct image URL or local image path."
+        }
+      }
+    },
+    "quote": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ru",
+        "en"
+      ],
+      "properties": {
+        "ru": {
+          "type": "string",
+          "description": "Russian factual clue about this Pokémon."
+        },
+        "en": {
+          "type": "string",
+          "description": "English factual clue about this Pokémon; it does not need to be a verbatim game entry."
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "provider",
+            "type",
+            "status"
+          ],
+          "properties": {
+            "provider": {
+              "const": "Pokedle"
+            },
+            "type": {
+              "const": "curated-factual-clue"
+            },
+            "status": {
+              "const": "curated"
+            }
+          },
+          "description": "Optional provenance. Pokedle identifies an editorial factual clue; other future sources can be added here without treating the clue as an official game quotation."
+        }
+      }
+    }
+  }
+}

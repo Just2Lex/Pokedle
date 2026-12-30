@@ -1,0 +1,55 @@
+{
+  "name": "pokedle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pokedle — a daily Pokémon guessing game with nine generations and four modes.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "data:validate": "npm run database:validate",
+    "data:sync": "npm run database:sync",
+    "database:sync": "node database/scripts/sync-pokemon.mjs",
+    "database:validate": "node scripts/validate-data.mjs",
+    "database:cleanup-legacy": "node scripts/cleanup-legacy-data.mjs",
+    "database:verify-gen1": "node scripts/validate-data.mjs --strict-facts",
+    "database:import-manual-cards": "node database/scripts/import-manual-cards.mjs",
+    "database:verify-gen2": "node scripts/validate-data.mjs --strict-generation=2",
+    "database:sync-gen2": "node database/scripts/sync-generation-2.mjs",
+    "database:sync-gen3": "node database/scripts/sync-generation-3.mjs",
+    "database:verify-gen3": "node scripts/validate-data.mjs --strict-generation=3",
+    "database:sync-gen4": "node database/scripts/sync-generation-4.mjs",
+    "database:sync-gen5": "node database/scripts/sync-generation-5.mjs",
+    "database:verify-gen4": "node scripts/validate-data.mjs --strict-generation=4",
+    "database:verify-gen5": "node scripts/validate-data.mjs --strict-generation=5",
+    "database:sync-gen6": "node database/scripts/sync-generation-6.mjs",
+    "database:verify-gen6": "node scripts/validate-data.mjs --strict-generation=6",
+    "database:sync-gen7": "node database/scripts/sync-generation-7.mjs",
+    "database:verify-gen7": "node scripts/validate-data.mjs --strict-generation=7",
+    "database:sync-gen8": "node database/scripts/sync-generation-8.mjs",
+    "database:verify-gen8": "node scripts/validate-data.mjs --strict-generation=8",
+    "database:sync-gen9": "node database/scripts/sync-generation-9.mjs",
+    "database:verify-gen9": "node scripts/validate-data.mjs --strict-generation=9"
+  },
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "lucide-react": "^0.468.0",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.9",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.2.3",
+    "tailwindcss": "^4.0.9",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

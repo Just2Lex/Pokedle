@@ -1,0 +1,10 @@
+{
+  "name": "pokemon-game-data",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pokémon catalog and assets for DexDay",
+  "scripts": {
+    "sync": "node scripts/sync-pokemon.mjs",
+    "validate": "node scripts/validate-data.mjs"
+  }
+}

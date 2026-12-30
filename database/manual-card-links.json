@@ -1,0 +1,11 @@
+{
+  "source": "Pokemon.com official Pokémon TCG Card Database (manual correction template)",
+  "instructions": [
+    "This file can add or replace card image URLs for any Pokémon already present in database/pokemon.json, including future generations.",
+    "Only add rows for Pokémon that need a card image or a corrected image URL.",
+    "Add a row with nationalDex, pokemon, cardPageUrl, cardImageUrl and tcgCardId.",
+    "cardImageUrl must be a direct HTTPS image URL or a /database-assets/cards/... path, not an HTML page URL.",
+    "tcgCardId is optional; use null for Pokemon.com images."
+  ],
+  "cards": []
+}

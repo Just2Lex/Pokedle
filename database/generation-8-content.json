@@ -1,0 +1,1538 @@
+[
+  {
+    "nationalDex": 810,
+    "slug": "grookey",
+    "nameRu": "Груки",
+    "nameEn": "Grookey",
+    "quote": {
+      "ru": "Он извлекает ритмы, постукивая палочкой по предметам и растениям.",
+      "en": "It creates rhythms by tapping objects and plants with its stick.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 811,
+    "slug": "thwackey",
+    "nameRu": "Тваки",
+    "nameEn": "Thwackey",
+    "quote": {
+      "ru": "Две палочки помогают ему поддерживать быстрый и сложный ритм.",
+      "en": "It uses two sticks to keep a fast and intricate beat.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 812,
+    "slug": "rillaboom",
+    "nameRu": "Риллабум",
+    "nameEn": "Rillaboom",
+    "quote": {
+      "ru": "Его барабан сделан из пня, а ритм способен поддерживать силы леса.",
+      "en": "Its drum is made from a stump, and its rhythm can energize the forest.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 813,
+    "slug": "scorbunny",
+    "nameRu": "Скорбанни",
+    "nameEn": "Scorbunny",
+    "quote": {
+      "ru": "Его ноги разогреваются во время бега, усиливая огненные удары.",
+      "en": "Its feet heat up as it runs, powering its fiery kicks.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 814,
+    "slug": "raboot",
+    "nameRu": "Рабут",
+    "nameEn": "Raboot",
+    "quote": {
+      "ru": "Густой мех сохраняет тепло, а огненные приёмы оно выполняет ногами.",
+      "en": "Its thick fur retains heat, and it performs fiery moves with its feet.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 815,
+    "slug": "cinderace",
+    "nameRu": "Синдерэйс",
+    "nameEn": "Cinderace",
+    "quote": {
+      "ru": "Он мастерски обращается с огненным шаром, словно футболист.",
+      "en": "It expertly controls a ball of fire like a skilled footballer.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 816,
+    "slug": "sobble",
+    "nameRu": "Соббл",
+    "nameEn": "Sobble",
+    "quote": {
+      "ru": "При испуге он выделяет слёзы, вызывающие у окружающих сильный плач.",
+      "en": "When frightened, it releases tears that make others cry intensely.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 817,
+    "slug": "drizzile",
+    "nameRu": "Дриззайл",
+    "nameEn": "Drizzile",
+    "quote": {
+      "ru": "Он прячется и использует влагу на ладонях для создания водяных шаров.",
+      "en": "It hides and uses moisture on its palms to create water balloons.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 818,
+    "slug": "inteleon",
+    "nameRu": "Интелеон",
+    "nameEn": "Inteleon",
+    "quote": {
+      "ru": "Его пальцы способны выпускать струи воды с высокой точностью.",
+      "en": "Its fingers can fire highly precise jets of water.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 819,
+    "slug": "skwovet",
+    "nameRu": "Сквовет",
+    "nameEn": "Skwovet",
+    "quote": {
+      "ru": "Он постоянно запасает ягоды в защёчных мешках.",
+      "en": "It constantly stores berries in its cheek pouches.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 820,
+    "slug": "greedent",
+    "nameRu": "Гридент",
+    "nameEn": "Greedent",
+    "quote": {
+      "ru": "Он набивает защёчные мешки ягодами и ест практически всё, что находит.",
+      "en": "It stuffs its cheek pouches with berries and eats almost anything it finds.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 821,
+    "slug": "rookidee",
+    "nameRu": "Рукиди",
+    "nameEn": "Rookidee",
+    "quote": {
+      "ru": "Несмотря на небольшой размер, он смело бросает вызов более крупным противникам.",
+      "en": "Despite its small size, it bravely challenges much larger opponents.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 822,
+    "slug": "corvisquire",
+    "nameRu": "Корвисквайр",
+    "nameEn": "Corvisquire",
+    "quote": {
+      "ru": "Он собирает и использует найденные предметы как инструменты.",
+      "en": "It collects and uses found objects as tools.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 823,
+    "slug": "corviknight",
+    "nameRu": "Корвинайт",
+    "nameEn": "Corviknight",
+    "quote": {
+      "ru": "Его прочная броня и умение летать сделали его известным воздушным такси.",
+      "en": "Its sturdy armor and flying ability make it a renowned flying taxi.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 824,
+    "slug": "blipbug",
+    "nameRu": "Блипбаг",
+    "nameEn": "Blipbug",
+    "quote": {
+      "ru": "Он постоянно собирает информацию усиками и отличается высоким интеллектом.",
+      "en": "It constantly gathers information with its antennae and is highly intelligent.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 825,
+    "slug": "dottler",
+    "nameRu": "Доттлер",
+    "nameEn": "Dottler",
+    "quote": {
+      "ru": "Его панцирь покрыт геометрическими узорами, а внутри идёт развитие.",
+      "en": "Its shell is covered in geometric patterns while it develops inside.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 826,
+    "slug": "orbeetle",
+    "nameRu": "Орбитл",
+    "nameEn": "Orbeetle",
+    "quote": {
+      "ru": "Его огромный мозг позволяет ему управлять психической энергией на расстоянии.",
+      "en": "Its enormous brain lets it manipulate psychic energy from a distance.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 827,
+    "slug": "nickit",
+    "nameRu": "Никит",
+    "nameEn": "Nickit",
+    "quote": {
+      "ru": "Он крадёт еду у других и заметает следы пушистым хвостом.",
+      "en": "It steals food from others and sweeps away its tracks with its fluffy tail.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 828,
+    "slug": "thievul",
+    "nameRu": "Тивул",
+    "nameEn": "Thievul",
+    "quote": {
+      "ru": "Он выслеживает добычу и ловко похищает её припасы.",
+      "en": "It stalks its prey and deftly steals its supplies.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 829,
+    "slug": "gossifleur",
+    "nameRu": "Госсифлёр",
+    "nameEn": "Gossifleur",
+    "quote": {
+      "ru": "Его лёгкие лепестки разносятся ветром, а пыльца обладает целебными свойствами.",
+      "en": "Its light petals travel on the wind, and its pollen has healing properties.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 830,
+    "slug": "eldegoss",
+    "nameRu": "Эльдегосс",
+    "nameEn": "Eldegoss",
+    "quote": {
+      "ru": "Семена на его пушистой головке богаты питательными веществами.",
+      "en": "The seeds on its fluffy head are rich in nutrients.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 831,
+    "slug": "wooloo",
+    "nameRu": "Вулу",
+    "nameEn": "Wooloo",
+    "quote": {
+      "ru": "Его густая шерсть смягчает падения и быстро отрастает после стрижки.",
+      "en": "Its thick wool cushions falls and quickly grows back after shearing.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 832,
+    "slug": "dubwool",
+    "nameRu": "Дабвул",
+    "nameEn": "Dubwool",
+    "quote": {
+      "ru": "Его крепкие рога служат для столкновений, а шерсть защищает тело.",
+      "en": "Its sturdy horns are used for charging, while its wool protects its body.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 833,
+    "slug": "chewtle",
+    "nameRu": "Чутл",
+    "nameEn": "Chewtle",
+    "quote": {
+      "ru": "Он кусает всё, что попадается ему на пути, используя крепкую челюсть.",
+      "en": "It bites anything in its path with its powerful jaw.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 834,
+    "slug": "drednaw",
+    "nameRu": "Дрэдно",
+    "nameEn": "Drednaw",
+    "quote": {
+      "ru": "Его челюсти настолько сильны, что способны перекусить камень.",
+      "en": "Its jaws are so powerful that they can bite through rock.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 835,
+    "slug": "yamper",
+    "nameRu": "Ямпер",
+    "nameEn": "Yamper",
+    "quote": {
+      "ru": "Он любит бегать за движущимися объектами и накапливает электричество.",
+      "en": "It loves chasing moving objects and builds up electricity as it runs.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 836,
+    "slug": "boltund",
+    "nameRu": "Болтанд",
+    "nameEn": "Boltund",
+    "quote": {
+      "ru": "Электричество в его мышцах усиливает скорость и выносливость при беге.",
+      "en": "Electricity in its muscles boosts its speed and stamina when running.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 837,
+    "slug": "rolycoly",
+    "nameRu": "Роликоли",
+    "nameEn": "Rolycoly",
+    "quote": {
+      "ru": "Он катится на одном колесе и использует угольное тело как топливо.",
+      "en": "It rolls on a single wheel and uses its coal-like body as fuel.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "cave"
+  },
+  {
+    "nationalDex": 838,
+    "slug": "carkol",
+    "nameRu": "Каркол",
+    "nameEn": "Carkol",
+    "quote": {
+      "ru": "Он перевозит раскалённый уголь внутри своего тела и движется на колёсах.",
+      "en": "It carries burning coal inside its body and moves on wheels.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "cave"
+  },
+  {
+    "nationalDex": 839,
+    "slug": "coalossal",
+    "nameRu": "Коалоссал",
+    "nameEn": "Coalossal",
+    "quote": {
+      "ru": "В бою его угольная гора раскаляется докрасна.",
+      "en": "In battle, the mountain of coal on its back glows red-hot.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "cave"
+  },
+  {
+    "nationalDex": 840,
+    "slug": "applin",
+    "nameRu": "Апплин",
+    "nameEn": "Applin",
+    "quote": {
+      "ru": "Он живёт внутри яблока, которое служит ему и домом, и защитой.",
+      "en": "It lives inside an apple that serves as both its home and protection.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 841,
+    "slug": "flapple",
+    "nameRu": "Флаппл",
+    "nameEn": "Flapple",
+    "quote": {
+      "ru": "Крылья из яблочной кожуры позволяют ему летать и распылять едкую жидкость.",
+      "en": "Its apple-peel wings let it fly and spray an acidic liquid.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 842,
+    "slug": "appletun",
+    "nameRu": "Апплтун",
+    "nameEn": "Appletun",
+    "quote": {
+      "ru": "Сладкий аромат его спины привлекает насекомых, а кожа похожа на яблочный пирог.",
+      "en": "The sweet scent of its back attracts insects, and its skin resembles apple pie.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 843,
+    "slug": "silicobra",
+    "nameRu": "Силикобра",
+    "nameEn": "Silicobra",
+    "quote": {
+      "ru": "Он зарывается в песок и хранит его в мешках по бокам головы.",
+      "en": "It burrows into sand and stores it in sacs on the sides of its head.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rough-terrain"
+  },
+  {
+    "nationalDex": 844,
+    "slug": "sandaconda",
+    "nameRu": "Сандаконда",
+    "nameEn": "Sandaconda",
+    "quote": {
+      "ru": "Он сжимает тело, чтобы выстрелить накопленным песком мощным вихрем.",
+      "en": "It coils its body to fire stored sand in a powerful whirlwind.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rough-terrain"
+  },
+  {
+    "nationalDex": 845,
+    "slug": "cramorant",
+    "nameRu": "Краморант",
+    "nameEn": "Cramorant",
+    "quote": {
+      "ru": "Во время ныряния он может вынырнуть с добычей в клюве.",
+      "en": "When it dives, it may surface with prey clamped in its beak.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 846,
+    "slug": "arrokuda",
+    "nameRu": "Аррокуда",
+    "nameEn": "Arrokuda",
+    "quote": {
+      "ru": "Его обтекаемое тело позволяет ему стремительно рассекать воду.",
+      "en": "Its streamlined body lets it slice swiftly through the water.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 847,
+    "slug": "barraskewda",
+    "nameRu": "Барраскюда",
+    "nameEn": "Barraskewda",
+    "quote": {
+      "ru": "Он вращает заострённую челюсть и развивает огромную скорость под водой.",
+      "en": "It spins its pointed jaw and reaches tremendous speed underwater.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 848,
+    "slug": "toxel",
+    "nameRu": "Токсел",
+    "nameEn": "Toxel",
+    "quote": {
+      "ru": "Он выделяет слабый яд через кожу и накапливает электрический заряд.",
+      "en": "It secretes weak poison through its skin and builds up an electric charge.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 849,
+    "slug": "toxtricity",
+    "nameRu": "Токстрисити",
+    "nameEn": "Toxtricity",
+    "quote": {
+      "ru": "Он создаёт электричество, проводя когтями по выступам на груди, словно играя на гитаре.",
+      "en": "It generates electricity by strumming the bumps on its chest like a guitar.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 850,
+    "slug": "sizzlipede",
+    "nameRu": "Сиззлипед",
+    "nameEn": "Sizzlipede",
+    "quote": {
+      "ru": "Его тело нагревается, а круглые отметины на нём светятся огненным цветом.",
+      "en": "Its body heats up, and the round markings along it glow with fiery light.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "cave"
+  },
+  {
+    "nationalDex": 851,
+    "slug": "centiskorch",
+    "nameRu": "Сентискорч",
+    "nameEn": "Centiskorch",
+    "quote": {
+      "ru": "Его тело достигает чрезвычайно высокой температуры и излучает жар.",
+      "en": "Its body reaches an extremely high temperature and radiates heat.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "cave"
+  },
+  {
+    "nationalDex": 852,
+    "slug": "clobbopus",
+    "nameRu": "Клоббопус",
+    "nameEn": "Clobbopus",
+    "quote": {
+      "ru": "Он исследует окружающий мир, ощупывая предметы щупальцами.",
+      "en": "It explores the world by feeling objects with its tentacles.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 853,
+    "slug": "grapploct",
+    "nameRu": "Грапплокт",
+    "nameEn": "Grapploct",
+    "quote": {
+      "ru": "Он предпочитает схватки и использует гибкие щупальца для захватов.",
+      "en": "It favors grappling battles and uses flexible tentacles to seize opponents.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 854,
+    "slug": "sinistea",
+    "nameRu": "Синисти",
+    "nameEn": "Sinistea",
+    "quote": {
+      "ru": "Он обитает в старинной чашке и может вселяться в оставленный чай.",
+      "en": "It inhabits an old teacup and can possess tea that has been left behind.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 855,
+    "slug": "polteageist",
+    "nameRu": "Полтигейст",
+    "nameEn": "Polteageist",
+    "quote": {
+      "ru": "Он превращает чай в собственное тело и может вселяться в посуду.",
+      "en": "It turns tea into its body and can inhabit pieces of tableware.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 856,
+    "slug": "hatenna",
+    "nameRu": "Хатенна",
+    "nameEn": "Hatenna",
+    "quote": {
+      "ru": "Она чувствует эмоции окружающих и избегает мест с сильными переживаниями.",
+      "en": "It senses the emotions of those nearby and avoids places with intense feelings.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 857,
+    "slug": "hattrem",
+    "nameRu": "Хаттрем",
+    "nameEn": "Hattrem",
+    "quote": {
+      "ru": "Её коса на голове подавляет сильные эмоции тех, кто находится рядом.",
+      "en": "The braid on its head suppresses the strong emotions of those nearby.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 858,
+    "slug": "hatterene",
+    "nameRu": "Хаттерин",
+    "nameEn": "Hatterene",
+    "quote": {
+      "ru": "Её называют лесной ведьмой; она не терпит громких звуков и бурных эмоций.",
+      "en": "It is called the forest witch and dislikes loud noises and intense emotions.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 859,
+    "slug": "impidimp",
+    "nameRu": "Импидимп",
+    "nameEn": "Impidimp",
+    "quote": {
+      "ru": "Он питается отрицательными эмоциями и любит проказничать.",
+      "en": "It feeds on negative emotions and delights in causing mischief.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "cave"
+  },
+  {
+    "nationalDex": 860,
+    "slug": "morgrem",
+    "nameRu": "Моргрем",
+    "nameEn": "Morgrem",
+    "quote": {
+      "ru": "Он заманивает противников обманом, а затем атакует острыми волосами.",
+      "en": "It tricks opponents before attacking them with its sharp hair.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "cave"
+  },
+  {
+    "nationalDex": 861,
+    "slug": "grimmsnarl",
+    "nameRu": "Гриммснарл",
+    "nameEn": "Grimmsnarl",
+    "quote": {
+      "ru": "Его волосы обвивают тело как мускулы и усиливают физическую силу.",
+      "en": "Its hair wraps around its body like muscles and increases its physical strength.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "cave"
+  },
+  {
+    "nationalDex": 862,
+    "slug": "obstagoon",
+    "nameRu": "Обстагун",
+    "nameEn": "Obstagoon",
+    "quote": {
+      "ru": "Он скрещивает руки и провоцирует противника, чтобы затем контратаковать.",
+      "en": "It crosses its arms to provoke opponents before counterattacking.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 863,
+    "slug": "perrserker",
+    "nameRu": "Перрсеркер",
+    "nameEn": "Perrserker",
+    "quote": {
+      "ru": "Его железный шлем и когти помогают ему яростно сражаться.",
+      "en": "Its iron helmet and claws help it fight fiercely.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 864,
+    "slug": "cursola",
+    "nameRu": "Курсола",
+    "nameEn": "Cursola",
+    "quote": {
+      "ru": "Его призрачная форма возникла после того, как коралловое тело разрушилось.",
+      "en": "Its ghostly form emerged after its coral body was destroyed.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 865,
+    "slug": "sirfetchd",
+    "nameRu": "Сирфетчд",
+    "nameEn": "Sirfetch'd",
+    "quote": {
+      "ru": "Он сражается луком и щитом из лука-порея и никогда не отступает от честной дуэли.",
+      "en": "It fights with a leek lance and shield and never backs down from an honorable duel.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 866,
+    "slug": "mr-rime",
+    "nameRu": "Мистер Райм",
+    "nameEn": "Mr. Rime",
+    "quote": {
+      "ru": "Он искусно танцует чечётку и использует трость как реквизит.",
+      "en": "It is an expert tap dancer and uses its cane as a prop.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 867,
+    "slug": "runerigus",
+    "nameRu": "Рунеригус",
+    "nameEn": "Runerigus",
+    "quote": {
+      "ru": "Он возник из древнего рисунка, ожившего под воздействием проклятия.",
+      "en": "It formed from an ancient drawing brought to life by a curse.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "cave"
+  },
+  {
+    "nationalDex": 868,
+    "slug": "milcery",
+    "nameRu": "Милсери",
+    "nameEn": "Milcery",
+    "quote": {
+      "ru": "Его тело состоит из сладких сливок, а аромат привлекает кондитеров.",
+      "en": "Its body is made of sweet cream, and its aroma attracts pastry chefs.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 869,
+    "slug": "alcremie",
+    "nameRu": "Алкреми",
+    "nameEn": "Alcremie",
+    "quote": {
+      "ru": "Она производит сладкие сливки, которыми угощает тех, кому доверяет.",
+      "en": "It produces sweet cream to share with those it trusts.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 870,
+    "slug": "falinks",
+    "nameRu": "Фалинкс",
+    "nameEn": "Falinks",
+    "quote": {
+      "ru": "Это отряд из нескольких особей, которые действуют как единое целое.",
+      "en": "It is a formation of several individuals that act as a single unit.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "grassland"
+  },
+  {
+    "nationalDex": 871,
+    "slug": "pincurchin",
+    "nameRu": "Пинкурчин",
+    "nameEn": "Pincurchin",
+    "quote": {
+      "ru": "Он выпускает электричество из игл, которыми покрыто его тело.",
+      "en": "It releases electricity from the spikes covering its body.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 872,
+    "slug": "snom",
+    "nameRu": "Сном",
+    "nameEn": "Snom",
+    "quote": {
+      "ru": "Он ползает по снегу и поедает снег и лёд, чтобы расти.",
+      "en": "It crawls through snow and eats snow and ice to grow.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 873,
+    "slug": "frosmoth",
+    "nameRu": "Фросмот",
+    "nameEn": "Frosmoth",
+    "quote": {
+      "ru": "Его крылья покрыты ледяной пылью, которая охлаждает воздух вокруг.",
+      "en": "Its wings are covered in icy scales that chill the air around it.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 874,
+    "slug": "stonjourner",
+    "nameRu": "Стонджорнер",
+    "nameEn": "Stonjourner",
+    "quote": {
+      "ru": "Он напоминает каменный монумент и собирается с другими на равнинах.",
+      "en": "It resembles a stone monument and gathers with others on plains.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 875,
+    "slug": "eiscue",
+    "nameRu": "Айскью",
+    "nameEn": "Eiscue",
+    "quote": {
+      "ru": "Ледяной куб на его голове защищает лицо и меняет форму при ударе.",
+      "en": "The ice cube on its head protects its face and changes shape when struck.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 876,
+    "slug": "indeedee",
+    "nameRu": "Индиди",
+    "nameEn": "Indeedee",
+    "quote": {
+      "ru": "Он улавливает настроение людей и помогает им в повседневных делах.",
+      "en": "It senses people’s moods and helps them with everyday tasks.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 877,
+    "slug": "morpeko",
+    "nameRu": "Морпеко",
+    "nameEn": "Morpeko",
+    "quote": {
+      "ru": "Его настроение и внешний вид меняются, когда заканчивается запас пищи.",
+      "en": "Its mood and appearance change when its food reserves run low.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "urban"
+  },
+  {
+    "nationalDex": 878,
+    "slug": "cufant",
+    "nameRu": "Куфант",
+    "nameEn": "Cufant",
+    "quote": {
+      "ru": "Его медная кожа зеленеет при контакте с водой.",
+      "en": "Its copper skin turns green when exposed to water.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 879,
+    "slug": "copperajah",
+    "nameRu": "Коппераджа",
+    "nameEn": "Copperajah",
+    "quote": {
+      "ru": "Его хобот обладает огромной силой и способен переворачивать большие предметы.",
+      "en": "Its trunk has immense strength and can overturn large objects.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 880,
+    "slug": "dracozolt",
+    "nameRu": "Дракозолт",
+    "nameEn": "Dracozolt",
+    "quote": {
+      "ru": "Его мощные ноги способны генерировать электричество, но древняя реконструкция получилась несбалансированной.",
+      "en": "Its powerful legs can generate electricity, but this ancient reconstruction is unbalanced.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 881,
+    "slug": "arctozolt",
+    "nameRu": "Арктозолт",
+    "nameEn": "Arctozolt",
+    "quote": {
+      "ru": "Он дрожит от холода и создаёт электричество, двигая верхней частью тела.",
+      "en": "It shivers from the cold and generates electricity by moving its upper body.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 882,
+    "slug": "dracovish",
+    "nameRu": "Драковиш",
+    "nameEn": "Dracovish",
+    "quote": {
+      "ru": "Его челюсти обладают огромной силой, а на суше он быстро устаёт.",
+      "en": "Its jaws are immensely powerful, but it quickly tires on land.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 883,
+    "slug": "arctovish",
+    "nameRu": "Арктовиш",
+    "nameEn": "Arctovish",
+    "quote": {
+      "ru": "Ледяная голова защищает его от нападений, но затрудняет дыхание.",
+      "en": "Its icy head protects it from attacks but makes breathing difficult.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 884,
+    "slug": "duraludon",
+    "nameRu": "Дюралюдон",
+    "nameEn": "Duraludon",
+    "quote": {
+      "ru": "Его металлическое тело одновременно лёгкое и прочное, а живёт он в горах.",
+      "en": "Its metallic body is both light and durable, and it lives in mountainous areas.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 885,
+    "slug": "dreepy",
+    "nameRu": "Дрипи",
+    "nameEn": "Dreepy",
+    "quote": {
+      "ru": "Он обитает в болотах и после возрождения в виде призрака ищет друзей.",
+      "en": "It lives in wetlands and, after returning as a ghost, seeks friends.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 886,
+    "slug": "drakloak",
+    "nameRu": "Драклоак",
+    "nameEn": "Drakloak",
+    "quote": {
+      "ru": "Он носит Дрипи на голове и заботится о нём, пока тот не вырастет.",
+      "en": "It carries a Dreepy on its head and cares for it until it grows.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 887,
+    "slug": "dragapult",
+    "nameRu": "Драгапульт",
+    "nameEn": "Dragapult",
+    "quote": {
+      "ru": "Он запускает Дрипи из рогов на голове с невероятной скоростью.",
+      "en": "It launches Dreepy from the horns on its head at incredible speed.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "waters-edge"
+  },
+  {
+    "nationalDex": 888,
+    "slug": "zacian",
+    "nameRu": "Зэйшиан",
+    "nameEn": "Zacian",
+    "quote": {
+      "ru": "Легендарный воин с мечом в пасти способен рассекать противников одним взмахом.",
+      "en": "This legendary warrior holds a sword in its mouth and can cut foes with a single swing.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 889,
+    "slug": "zamazenta",
+    "nameRu": "Земазента",
+    "nameEn": "Zamazenta",
+    "quote": {
+      "ru": "Его щитообразная грива способна выдерживать мощнейшие атаки.",
+      "en": "Its shield-like mane can withstand extremely powerful attacks.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 890,
+    "slug": "eternatus",
+    "nameRu": "Этернатус",
+    "nameEn": "Eternatus",
+    "quote": {
+      "ru": "Его тело содержит энергию, связанную с явлением Динамакса.",
+      "en": "Its body contains energy connected to the phenomenon of Dynamax.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 891,
+    "slug": "kubfu",
+    "nameRu": "Кабфу",
+    "nameEn": "Kubfu",
+    "quote": {
+      "ru": "Он тренируется в боевых искусствах и стремится стать сильнее через дисциплину.",
+      "en": "It trains in martial arts and seeks strength through discipline.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 892,
+    "slug": "urshifu",
+    "nameRu": "Уршифу",
+    "nameEn": "Urshifu",
+    "quote": {
+      "ru": "Его стиль боя зависит от того, наносит ли он один мощный удар или серию быстрых ударов.",
+      "en": "Its fighting style depends on whether it delivers one powerful strike or a rapid series.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 893,
+    "slug": "zarude",
+    "nameRu": "Заруд",
+    "nameEn": "Zarude",
+    "quote": {
+      "ru": "Он живёт в густых лесах и использует лианы, растущие с его тела.",
+      "en": "It lives in dense forests and uses vines that grow from its body.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 894,
+    "slug": "regieleki",
+    "nameRu": "Реджилеки",
+    "nameEn": "Regieleki",
+    "quote": {
+      "ru": "Его тело состоит из электрической энергии, заключённой в кольца.",
+      "en": "Its body is made of electric energy contained within rings.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 895,
+    "slug": "regidrago",
+    "nameRu": "Реджидраго",
+    "nameEn": "Regidrago",
+    "quote": {
+      "ru": "Его голова напоминает дракона и, согласно легенде, состоит из кристаллизованной энергии.",
+      "en": "Its head resembles a dragon and is said to be made of crystallized energy.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 896,
+    "slug": "glastrier",
+    "nameRu": "Гластрир",
+    "nameEn": "Glastrier",
+    "quote": {
+      "ru": "Его ледяные копыта обладают разрушительной силой, а характер крайне свиреп.",
+      "en": "Its icy hooves have devastating power, and its temperament is fierce.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 897,
+    "slug": "spectrier",
+    "nameRu": "Спектрир",
+    "nameEn": "Spectrier",
+    "quote": {
+      "ru": "Он мчится в ночи и питается жизненной энергией спящих существ.",
+      "en": "It races through the night and feeds on the life energy of sleeping beings.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 898,
+    "slug": "calyrex",
+    "nameRu": "Калирекс",
+    "nameEn": "Calyrex",
+    "quote": {
+      "ru": "Древний правитель способен видеть прошлое, настоящее и будущее.",
+      "en": "This ancient ruler can see the past, present, and future.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  },
+  {
+    "nationalDex": 899,
+    "slug": "wyrdeer",
+    "nameRu": "Вирдир",
+    "nameEn": "Wyrdeer",
+    "quote": {
+      "ru": "Его величественные рога излучают психическую энергию и помогают прокладывать путь.",
+      "en": "Its majestic antlers emit psychic energy and help it navigate.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 900,
+    "slug": "kleavor",
+    "nameRu": "Кливор",
+    "nameEn": "Kleavor",
+    "quote": {
+      "ru": "Его конечности превратились в острые каменные топоры.",
+      "en": "Its limbs have become sharp stone axes.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "forest"
+  },
+  {
+    "nationalDex": 901,
+    "slug": "ursaluna",
+    "nameRu": "Урсалуна",
+    "nameEn": "Ursaluna",
+    "quote": {
+      "ru": "Он использует обоняние и способность чувствовать вибрации земли для поиска пищи.",
+      "en": "It uses its sense of smell and ability to feel ground vibrations to find food.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rough-terrain"
+  },
+  {
+    "nationalDex": 902,
+    "slug": "basculegion",
+    "nameRu": "Баскулиджен",
+    "nameEn": "Basculegion",
+    "quote": {
+      "ru": "Он переносит души павших сородичей и черпает из них силу.",
+      "en": "It carries the souls of fallen companions and draws strength from them.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 903,
+    "slug": "sneasler",
+    "nameRu": "Снизлер",
+    "nameEn": "Sneasler",
+    "quote": {
+      "ru": "Его когти выделяют яд, а ловкость позволяет взбираться по отвесным скалам.",
+      "en": "Its claws secrete poison, and its agility lets it climb sheer cliffs.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "mountain"
+  },
+  {
+    "nationalDex": 904,
+    "slug": "overqwil",
+    "nameRu": "Оверквил",
+    "nameEn": "Overqwil",
+    "quote": {
+      "ru": "Его тело покрыто ядовитыми шипами, которые могут сильно увеличиваться.",
+      "en": "Its body is covered in poisonous spikes that can grow considerably larger.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "sea"
+  },
+  {
+    "nationalDex": 905,
+    "slug": "enamorus",
+    "nameRu": "Энаморус",
+    "nameEn": "Enamorus",
+    "quote": {
+      "ru": "Её появление возвещает приход весны, а она управляет ветрами и любовью.",
+      "en": "Its arrival heralds spring, and it governs winds and love.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    },
+    "habitat": "rare"
+  }
+]

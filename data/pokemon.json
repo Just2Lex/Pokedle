@@ -1,0 +1,602 @@
+[
+  {
+    "id": "0001",
+    "nationalDex": 1,
+    "slug": "bulbasaur",
+    "name": {
+      "ru": "Бульбазавр",
+      "en": "Bulbasaur"
+    },
+    "type1": "grass",
+    "type2": "poison",
+    "habitat": "grassland",
+    "colors": [
+      "green"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "bulbasaur-line",
+    "heightM": 0.7,
+    "weightKg": 6.9,
+    "generation": 1,
+    "ability": "Overgrow",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
+    },
+    "quote": {
+      "ru": "С рождения на его спине растёт семя. Оно запасает энергию и постепенно раскрывается вместе с покемоном.",
+      "en": "A seed grows on its back from birth, storing energy as it develops alongside the Pokémon."
+    }
+  },
+  {
+    "id": "0002",
+    "nationalDex": 2,
+    "slug": "ivysaur",
+    "name": {
+      "ru": "Айвизавр",
+      "en": "Ivysaur"
+    },
+    "type1": "grass",
+    "type2": "poison",
+    "habitat": "grassland",
+    "colors": [
+      "green"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "bulbasaur-line",
+    "heightM": 1.0,
+    "weightKg": 13.0,
+    "generation": 1,
+    "ability": "Overgrow",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/2.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png"
+    },
+    "quote": {
+      "ru": "Бутон на его спине становится тяжелее, а солнечный свет помогает ему накапливать силы перед цветением.",
+      "en": "The bud on its back grows heavier, while sunlight helps it gather strength before blooming."
+    }
+  },
+  {
+    "id": "0003",
+    "nationalDex": 3,
+    "slug": "venusaur",
+    "name": {
+      "ru": "Венузавр",
+      "en": "Venusaur"
+    },
+    "type1": "grass",
+    "type2": "poison",
+    "habitat": "grassland",
+    "colors": [
+      "green"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "bulbasaur-line",
+    "heightM": 2.0,
+    "weightKg": 100.0,
+    "generation": 1,
+    "ability": "Overgrow",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png"
+    },
+    "quote": {
+      "ru": "Огромный цветок на его спине раскрывается под солнечными лучами и источает приятный аромат.",
+      "en": "The giant flower on its back opens in sunlight and releases a pleasant fragrance."
+    }
+  },
+  {
+    "id": "0004",
+    "nationalDex": 4,
+    "slug": "charmander",
+    "name": {
+      "ru": "Чармандер",
+      "en": "Charmander"
+    },
+    "type1": "fire",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "charmander-line",
+    "heightM": 0.6,
+    "weightKg": 8.5,
+    "generation": 1,
+    "ability": "Blaze",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png"
+    },
+    "quote": {
+      "ru": "Пламя на кончике его хвоста отражает жизненную силу: оно ярче, когда покемон здоров и полон энергии.",
+      "en": "The flame at the tip of its tail reflects its vitality and burns brighter when it is healthy."
+    }
+  },
+  {
+    "id": "0005",
+    "nationalDex": 5,
+    "slug": "charmeleon",
+    "name": {
+      "ru": "Чармелеон",
+      "en": "Charmeleon"
+    },
+    "type1": "fire",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "charmander-line",
+    "heightM": 1.1,
+    "weightKg": 19.0,
+    "generation": 1,
+    "ability": "Blaze",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/5.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png"
+    },
+    "quote": {
+      "ru": "В бою его темперамент становится особенно заметен: чем сильнее противник, тем азартнее он сражается.",
+      "en": "Its fiery temperament shows in battle: the stronger the opponent, the more fiercely it fights."
+    }
+  },
+  {
+    "id": "0006",
+    "nationalDex": 6,
+    "slug": "charizard",
+    "name": {
+      "ru": "Чаризард",
+      "en": "Charizard"
+    },
+    "type1": "fire",
+    "type2": "flying",
+    "habitat": "mountain",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "charmander-line",
+    "heightM": 1.7,
+    "weightKg": 90.5,
+    "generation": 1,
+    "ability": "Blaze",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png"
+    },
+    "quote": {
+      "ru": "Он способен подниматься высоко в небо и изрыгать пламя такой силы, что оно может расплавить скалу.",
+      "en": "It can soar high into the sky and breathe intense flames powerful enough to melt rock."
+    }
+  },
+  {
+    "id": "0007",
+    "nationalDex": 7,
+    "slug": "squirtle",
+    "name": {
+      "ru": "Сквиртл",
+      "en": "Squirtle"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "squirtle-line",
+    "heightM": 0.5,
+    "weightKg": 9.0,
+    "generation": 1,
+    "ability": "Torrent",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png"
+    },
+    "quote": {
+      "ru": "При опасности он прячется в панцирь, а затем выпускает струю воды, чтобы отпугнуть противника.",
+      "en": "When threatened, it retreats into its shell and sprays a stream of water to drive foes away."
+    }
+  },
+  {
+    "id": "0008",
+    "nationalDex": 8,
+    "slug": "wartortle",
+    "name": {
+      "ru": "Вартортл",
+      "en": "Wartortle"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "squirtle-line",
+    "heightM": 1.0,
+    "weightKg": 22.5,
+    "generation": 1,
+    "ability": "Torrent",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/8.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png"
+    },
+    "quote": {
+      "ru": "Он ловко плавает, управляя движением хвостом. Говорят, что длинная шерсть на ушах помогает ему чувствовать течение.",
+      "en": "It swims with agile tail movements, and the long fur on its ears is said to sense currents."
+    }
+  },
+  {
+    "id": "0009",
+    "nationalDex": 9,
+    "slug": "blastoise",
+    "name": {
+      "ru": "Бластойз",
+      "en": "Blastoise"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "squirtle-line",
+    "heightM": 1.6,
+    "weightKg": 85.5,
+    "generation": 1,
+    "ability": "Torrent",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/9.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png"
+    },
+    "quote": {
+      "ru": "Мощные водомёты на его панцире позволяют выпускать снаряды с огромной скоростью и точностью.",
+      "en": "Powerful water cannons on its shell fire pressurized jets with tremendous speed and accuracy."
+    }
+  },
+  {
+    "id": "0010",
+    "nationalDex": 10,
+    "slug": "caterpie",
+    "name": {
+      "ru": "Катерпи",
+      "en": "Caterpie"
+    },
+    "type1": "bug",
+    "type2": null,
+    "habitat": "forest",
+    "colors": [
+      "green"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "caterpie-line",
+    "heightM": 0.3,
+    "weightKg": 2.9,
+    "generation": 1,
+    "ability": "Shield Dust",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png"
+    },
+    "quote": {
+      "ru": "Яркий узор на его теле помогает маскироваться среди листьев, а запах служит защитой от хищников.",
+      "en": "Its vivid markings help it blend among leaves, while a defensive scent keeps predators away."
+    }
+  },
+  {
+    "id": "0012",
+    "nationalDex": 12,
+    "slug": "butterfree",
+    "name": {
+      "ru": "Баттерфри",
+      "en": "Butterfree"
+    },
+    "type1": "bug",
+    "type2": "flying",
+    "habitat": "forest",
+    "colors": [
+      "white"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "caterpie-line",
+    "heightM": 1.1,
+    "weightKg": 32.0,
+    "generation": 1,
+    "ability": "Compound Eyes",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/12.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png"
+    },
+    "quote": {
+      "ru": "Его крылья покрыты мелким водоотталкивающим порошком, поэтому он может летать даже под дождём.",
+      "en": "Its wings carry a fine water-repellent powder, allowing it to keep flying even in rain."
+    }
+  },
+  {
+    "id": "0025",
+    "nationalDex": 25,
+    "slug": "pikachu",
+    "name": {
+      "ru": "Пикачу",
+      "en": "Pikachu"
+    },
+    "type1": "electric",
+    "type2": null,
+    "habitat": "forest",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "pichu-line",
+    "heightM": 0.4,
+    "weightKg": 6.0,
+    "generation": 1,
+    "ability": "Static",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+    },
+    "quote": {
+      "ru": "Он накапливает электричество в защёчных мешочках и может разряжать его, когда чувствует угрозу.",
+      "en": "It stores electricity in cheek pouches and can release a powerful discharge when threatened."
+    }
+  },
+  {
+    "id": "0026",
+    "nationalDex": 26,
+    "slug": "raichu",
+    "name": {
+      "ru": "Райчу",
+      "en": "Raichu"
+    },
+    "type1": "electric",
+    "type2": null,
+    "habitat": "forest",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "pichu-line",
+    "heightM": 0.8,
+    "weightKg": 30.0,
+    "generation": 1,
+    "ability": "Static",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/26.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png"
+    },
+    "quote": {
+      "ru": "Длинный хвост помогает ему заземлять избыток электричества, которое накапливается в его теле.",
+      "en": "Its long tail helps ground excess electricity that builds up inside its body."
+    }
+  },
+  {
+    "id": "0054",
+    "nationalDex": 54,
+    "slug": "psyduck",
+    "name": {
+      "ru": "Псайдак",
+      "en": "Psyduck"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "psyduck-line",
+    "heightM": 0.8,
+    "weightKg": 19.6,
+    "generation": 1,
+    "ability": "Damp",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/54.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png"
+    },
+    "quote": {
+      "ru": "Его часто мучают головные боли. Когда боль становится невыносимой, из него вырывается скрытая психическая сила.",
+      "en": "Frequent headaches trouble it; when the pain grows intense, hidden psychic power bursts out."
+    }
+  },
+  {
+    "id": "0094",
+    "nationalDex": 94,
+    "slug": "gengar",
+    "name": {
+      "ru": "Генгар",
+      "en": "Gengar"
+    },
+    "type1": "ghost",
+    "type2": "poison",
+    "habitat": "cave",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "gastly-line",
+    "heightM": 1.5,
+    "weightKg": 40.5,
+    "generation": 1,
+    "ability": "Cursed Body",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png"
+    },
+    "quote": {
+      "ru": "Он прячется в тени людей и предметов, охлаждая воздух вокруг себя и пугая тех, кто проходит мимо.",
+      "en": "It hides in the shadows of people and objects, chilling the air and startling passers-by."
+    }
+  },
+  {
+    "id": "0095",
+    "nationalDex": 95,
+    "slug": "onix",
+    "name": {
+      "ru": "Оникс",
+      "en": "Onix"
+    },
+    "type1": "rock",
+    "type2": "ground",
+    "habitat": "cave",
+    "colors": [
+      "gray"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "onix-line",
+    "heightM": 8.8,
+    "weightKg": 210.0,
+    "generation": 1,
+    "ability": "Rock Head",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/95.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png"
+    },
+    "quote": {
+      "ru": "Прокладывая туннели под землёй, он поглощает камни и постепенно превращает своё тело в ещё более твёрдую породу.",
+      "en": "As it tunnels underground, it absorbs boulders and gradually turns its body into harder rock."
+    }
+  },
+  {
+    "id": "0133",
+    "nationalDex": 133,
+    "slug": "eevee",
+    "name": {
+      "ru": "Иви",
+      "en": "Eevee"
+    },
+    "type1": "normal",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "eevee-line",
+    "heightM": 0.3,
+    "weightKg": 6.5,
+    "generation": 1,
+    "ability": "Run Away",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png"
+    },
+    "quote": {
+      "ru": "Его наследственность необычайно изменчива, поэтому условия вокруг него могут повлиять на будущую эволюцию.",
+      "en": "Its heredity is unusually flexible, so the environment can influence what it may evolve into."
+    }
+  },
+  {
+    "id": "0143",
+    "nationalDex": 143,
+    "slug": "snorlax",
+    "name": {
+      "ru": "Снорлакс",
+      "en": "Snorlax"
+    },
+    "type1": "normal",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "munchlax-line",
+    "heightM": 2.1,
+    "weightKg": 460.0,
+    "generation": 1,
+    "ability": "Thick Fat",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/143.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png"
+    },
+    "quote": {
+      "ru": "Большую часть дня он проводит во сне. Проснувшись, может съесть за один раз огромное количество еды.",
+      "en": "It spends much of the day asleep and can consume an enormous amount of food when it wakes."
+    }
+  },
+  {
+    "id": "0147",
+    "nationalDex": 147,
+    "slug": "dratini",
+    "name": {
+      "ru": "Дратини",
+      "en": "Dratini"
+    },
+    "type1": "dragon",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "dratini-line",
+    "heightM": 1.8,
+    "weightKg": 3.3,
+    "generation": 1,
+    "ability": "Shed Skin",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/147.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png"
+    },
+    "quote": {
+      "ru": "Долгое время его считали легендой. Он растёт, сбрасывая кожу, и живёт в глубоких водоёмах.",
+      "en": "Long considered a legend, it grows by shedding its skin and lives in deep bodies of water."
+    }
+  },
+  {
+    "id": "0039",
+    "nationalDex": 39,
+    "slug": "jigglypuff",
+    "name": {
+      "ru": "Джигглипафф",
+      "en": "Jigglypuff"
+    },
+    "type1": "normal",
+    "type2": "fairy",
+    "habitat": "grassland",
+    "colors": [
+      "pink"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "igglybuff-line",
+    "heightM": 0.5,
+    "weightKg": 5.5,
+    "generation": 1,
+    "ability": "Cute Charm",
+    "assets": {
+      "icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/39.png",
+      "silhouette": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
+      "card": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png"
+    },
+    "quote": {
+      "ru": "Его мягкая мелодичная песня усыпляет слушателей. Чтобы песня продолжалась, оно внимательно следит за дыханием.",
+      "en": "Its soft, melodic song lulls listeners to sleep, and it carefully matches the rhythm of their breathing."
+    }
+  }
+]

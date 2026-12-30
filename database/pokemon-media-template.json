@@ -1,0 +1,5891 @@
+[
+  {
+    "id": "0001",
+    "nationalDex": 1,
+    "slug": "bulbasaur",
+    "name": {
+      "ru": "Бульбазавр",
+      "en": "Bulbasaur"
+    },
+    "type1": "grass",
+    "type2": "poison",
+    "habitat": "grassland",
+    "colors": [
+      "green"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "bulbasaur-line",
+    "heightM": 0.7,
+    "weightKg": 6.9,
+    "generation": 1,
+    "ability": "Overgrow",
+    "assets": {
+      "icon": "media/icons/0001.png",
+      "silhouette": "media/silhouettes/0001.png",
+      "artwork": "media/artwork/0001.png",
+      "card": "media/cards/0001.webp",
+      "tcgCardId": "base1-44",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "На его спине с рождения растёт семя: оно накапливает энергию и постепенно увеличивается.",
+      "en": "A seed grows on its back from birth, storing energy as it gradually gets bigger.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0002",
+    "nationalDex": 2,
+    "slug": "ivysaur",
+    "name": {
+      "ru": "Ивизавр",
+      "en": "Ivysaur"
+    },
+    "type1": "grass",
+    "type2": "poison",
+    "habitat": "grassland",
+    "colors": [
+      "green"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "bulbasaur-line",
+    "heightM": 1,
+    "weightKg": 13,
+    "generation": 1,
+    "ability": "Overgrow",
+    "assets": {
+      "icon": "media/icons/0002.png",
+      "silhouette": "media/silhouettes/0002.png",
+      "artwork": "media/artwork/0002.png",
+      "card": "media/cards/0002.webp",
+      "tcgCardId": "base1-30",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Луковица на его спине набухает, когда он впитывает солнечный свет, и готовится раскрыться.",
+      "en": "The bulb on its back swells as it absorbs sunlight, getting ready to bloom.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0003",
+    "nationalDex": 3,
+    "slug": "venusaur",
+    "name": {
+      "ru": "Венузавр",
+      "en": "Venusaur"
+    },
+    "type1": "grass",
+    "type2": "poison",
+    "habitat": "grassland",
+    "colors": [
+      "green"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "bulbasaur-line",
+    "heightM": 2,
+    "weightKg": 100,
+    "generation": 1,
+    "ability": "Overgrow",
+    "assets": {
+      "icon": "media/icons/0003.png",
+      "silhouette": "media/silhouettes/0003.png",
+      "artwork": "media/artwork/0003.png",
+      "card": "media/cards/0003.webp",
+      "tcgCardId": "base1-15",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Большой цветок на его спине поглощает солнечную энергию и наполняет воздух сладким ароматом.",
+      "en": "The large flower on its back absorbs sunlight and fills the air with a sweet fragrance.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0004",
+    "nationalDex": 4,
+    "slug": "charmander",
+    "name": {
+      "ru": "Чармандер",
+      "en": "Charmander"
+    },
+    "type1": "fire",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "charmander-line",
+    "heightM": 0.6,
+    "weightKg": 8.5,
+    "generation": 1,
+    "ability": "Blaze",
+    "assets": {
+      "icon": "media/icons/0004.png",
+      "silhouette": "media/silhouettes/0004.png",
+      "artwork": "media/artwork/0004.png",
+      "card": "media/cards/0004.webp",
+      "tcgCardId": "base1-46",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Пламя на кончике его хвоста отражает состояние здоровья: у здоровой особи оно горит ярко.",
+      "en": "The flame on its tail reflects its health; a healthy one burns brightly.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0005",
+    "nationalDex": 5,
+    "slug": "charmeleon",
+    "name": {
+      "ru": "Чармелеон",
+      "en": "Charmeleon"
+    },
+    "type1": "fire",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "charmander-line",
+    "heightM": 1.1,
+    "weightKg": 19,
+    "generation": 1,
+    "ability": "Blaze",
+    "assets": {
+      "icon": "media/icons/0005.png",
+      "silhouette": "media/silhouettes/0005.png",
+      "artwork": "media/artwork/0005.png",
+      "card": "media/cards/0005.webp",
+      "tcgCardId": "base1-24",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Когда он возбуждён, пламя на хвосте разгорается голубовато-белым цветом.",
+      "en": "When it becomes excited, the flame on its tail burns a bluish white.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0006",
+    "nationalDex": 6,
+    "slug": "charizard",
+    "name": {
+      "ru": "Чаризард",
+      "en": "Charizard"
+    },
+    "type1": "fire",
+    "type2": "flying",
+    "habitat": "mountain",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "charmander-line",
+    "heightM": 1.7,
+    "weightKg": 90.5,
+    "generation": 1,
+    "ability": "Blaze",
+    "assets": {
+      "icon": "media/icons/0006.png",
+      "silhouette": "media/silhouettes/0006.png",
+      "artwork": "media/artwork/0006.png",
+      "card": "media/cards/0006.webp",
+      "tcgCardId": "base1-4",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он умеет летать и выдыхает настолько жаркое пламя, что может расплавить даже крупные камни.",
+      "en": "It can fly and breathe flames hot enough to melt large rocks.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0007",
+    "nationalDex": 7,
+    "slug": "squirtle",
+    "name": {
+      "ru": "Сквиртл",
+      "en": "Squirtle"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "squirtle-line",
+    "heightM": 0.5,
+    "weightKg": 9,
+    "generation": 1,
+    "ability": "Torrent",
+    "assets": {
+      "icon": "media/icons/0007.png",
+      "silhouette": "media/silhouettes/0007.png",
+      "artwork": "media/artwork/0007.png",
+      "card": "media/cards/0007.webp",
+      "tcgCardId": "base1-63",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "При опасности он втягивает лапы в панцирь и выпускает изо рта мощную струю воды.",
+      "en": "When threatened, it pulls its limbs into its shell and fires a strong jet of water from its mouth.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0008",
+    "nationalDex": 8,
+    "slug": "wartortle",
+    "name": {
+      "ru": "Вартортл",
+      "en": "Wartortle"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "squirtle-line",
+    "heightM": 1,
+    "weightKg": 22.5,
+    "generation": 1,
+    "ability": "Torrent",
+    "assets": {
+      "icon": "media/icons/0008.png",
+      "silhouette": "media/silhouettes/0008.png",
+      "artwork": "media/artwork/0008.png",
+      "card": "media/cards/0008.webp",
+      "tcgCardId": "base1-42",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его хвост покрыт густым мехом, а с возрастом этот мех становится всё темнее.",
+      "en": "Its tail is covered in thick fur, and the fur grows darker as it gets older.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0009",
+    "nationalDex": 9,
+    "slug": "blastoise",
+    "name": {
+      "ru": "Бластойз",
+      "en": "Blastoise"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "squirtle-line",
+    "heightM": 1.6,
+    "weightKg": 85.5,
+    "generation": 1,
+    "ability": "Torrent",
+    "assets": {
+      "icon": "media/icons/0009.png",
+      "silhouette": "media/silhouettes/0009.png",
+      "artwork": "media/artwork/0009.png",
+      "card": "media/cards/0009.webp",
+      "tcgCardId": "base1-2",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Из двух водомётов на панцире он стреляет струями воды под огромным давлением.",
+      "en": "It fires water from the two cannons on its shell at extremely high pressure.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0010",
+    "nationalDex": 10,
+    "slug": "caterpie",
+    "name": {
+      "ru": "Катерпи",
+      "en": "Caterpie"
+    },
+    "type1": "bug",
+    "type2": null,
+    "habitat": "forest",
+    "colors": [
+      "green"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "caterpie-line",
+    "heightM": 0.3,
+    "weightKg": 2.9,
+    "generation": 1,
+    "ability": "Shield Dust",
+    "assets": {
+      "icon": "media/icons/0010.png",
+      "silhouette": "media/silhouettes/0010.png",
+      "artwork": "media/artwork/0010.png",
+      "card": "media/cards/0010.webp",
+      "tcgCardId": "base1-45",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его усики служат органами обоняния, а при угрозе он выделяет неприятный запах.",
+      "en": "Its antennae are used for smell, and it releases an unpleasant odor when threatened.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0011",
+    "nationalDex": 11,
+    "slug": "metapod",
+    "name": {
+      "ru": "Метапод",
+      "en": "Metapod"
+    },
+    "type1": "bug",
+    "type2": null,
+    "habitat": "forest",
+    "colors": [
+      "green"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "caterpie-line",
+    "heightM": 0.7,
+    "weightKg": 9.9,
+    "generation": 1,
+    "ability": "Shed Skin",
+    "assets": {
+      "icon": "media/icons/0011.png",
+      "silhouette": "media/silhouettes/0011.png",
+      "artwork": "media/artwork/0011.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Под твёрдой оболочкой скрывается мягкое тело, поэтому во время превращения он почти не двигается.",
+      "en": "A soft body lies beneath its hard shell, so it barely moves while transforming.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0012",
+    "nationalDex": 12,
+    "slug": "butterfree",
+    "name": {
+      "ru": "Баттерфри",
+      "en": "Butterfree"
+    },
+    "type1": "bug",
+    "type2": "flying",
+    "habitat": "forest",
+    "colors": [
+      "white"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "caterpie-line",
+    "heightM": 1.1,
+    "weightKg": 32,
+    "generation": 1,
+    "ability": "Compound Eyes",
+    "assets": {
+      "icon": "media/icons/0012.png",
+      "silhouette": "media/silhouettes/0012.png",
+      "artwork": "media/artwork/0012.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его крылья покрыты водоотталкивающей пыльцой, благодаря которой он может летать даже под дождём.",
+      "en": "Its wings are coated with water-repellent powder, allowing it to fly even in the rain.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0013",
+    "nationalDex": 13,
+    "slug": "weedle",
+    "name": {
+      "ru": "Видл",
+      "en": "Weedle"
+    },
+    "type1": "bug",
+    "type2": "poison",
+    "habitat": "forest",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "weedle-line",
+    "heightM": 0.3,
+    "weightKg": 3.2,
+    "generation": 1,
+    "ability": "Shield Dust",
+    "assets": {
+      "icon": "media/icons/0013.png",
+      "silhouette": "media/silhouettes/0013.png",
+      "artwork": "media/artwork/0013.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "На макушке у него находится ядовитое жало, которым он защищается от хищников.",
+      "en": "A poisonous stinger on its head helps it defend itself from predators.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0014",
+    "nationalDex": 14,
+    "slug": "kakuna",
+    "name": {
+      "ru": "Какуна",
+      "en": "Kakuna"
+    },
+    "type1": "bug",
+    "type2": "poison",
+    "habitat": "forest",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "weedle-line",
+    "heightM": 0.6,
+    "weightKg": 10,
+    "generation": 1,
+    "ability": "Shed Skin",
+    "assets": {
+      "icon": "media/icons/0014.png",
+      "silhouette": "media/silhouettes/0014.png",
+      "artwork": "media/artwork/0014.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Во время превращения его оболочка постепенно твердеет, защищая мягкое тело внутри.",
+      "en": "As it transforms, its outer shell gradually hardens to protect the soft body inside.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0015",
+    "nationalDex": 15,
+    "slug": "beedrill",
+    "name": {
+      "ru": "Бидрилл",
+      "en": "Beedrill"
+    },
+    "type1": "bug",
+    "type2": "poison",
+    "habitat": "forest",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "weedle-line",
+    "heightM": 1,
+    "weightKg": 29.5,
+    "generation": 1,
+    "ability": "Swarm",
+    "assets": {
+      "icon": "media/icons/0015.png",
+      "silhouette": "media/silhouettes/0015.png",
+      "artwork": "media/artwork/0015.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "У него три ядовитых жала: по одному на каждой передней лапе и ещё одно на брюшке.",
+      "en": "It has three poisonous stingers: one on each foreleg and another on its abdomen.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0016",
+    "nationalDex": 16,
+    "slug": "pidgey",
+    "name": {
+      "ru": "Пиджи",
+      "en": "Pidgey"
+    },
+    "type1": "normal",
+    "type2": "flying",
+    "habitat": "forest",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "pidgey-line",
+    "heightM": 0.3,
+    "weightKg": 1.8,
+    "generation": 1,
+    "ability": "Keen Eye",
+    "assets": {
+      "icon": "media/icons/0016.png",
+      "silhouette": "media/silhouettes/0016.png",
+      "artwork": "media/artwork/0016.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "При опасности он взмахивает крыльями так быстро, что поднимает вокруг себя облако пыли.",
+      "en": "When threatened, it beats its wings rapidly and raises a cloud of dust around itself.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0017",
+    "nationalDex": 17,
+    "slug": "pidgeotto",
+    "name": {
+      "ru": "Пиджеотто",
+      "en": "Pidgeotto"
+    },
+    "type1": "normal",
+    "type2": "flying",
+    "habitat": "forest",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "pidgey-line",
+    "heightM": 1.1,
+    "weightKg": 30,
+    "generation": 1,
+    "ability": "Keen Eye",
+    "assets": {
+      "icon": "media/icons/0017.png",
+      "silhouette": "media/silhouettes/0017.png",
+      "artwork": "media/artwork/0017.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он охраняет большую территорию и атакует незваных гостей острыми когтями.",
+      "en": "It guards a large territory and attacks intruders with its sharp talons.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0018",
+    "nationalDex": 18,
+    "slug": "pidgeot",
+    "name": {
+      "ru": "Пиджит",
+      "en": "Pidgeot"
+    },
+    "type1": "normal",
+    "type2": "flying",
+    "habitat": "forest",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "pidgey-line",
+    "heightM": 1.5,
+    "weightKg": 39.5,
+    "generation": 1,
+    "ability": "Keen Eye",
+    "assets": {
+      "icon": "media/icons/0018.png",
+      "silhouette": "media/silhouettes/0018.png",
+      "artwork": "media/artwork/0018.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он способен развивать высокую скорость в полёте и атакует добычу, пикируя с неба.",
+      "en": "It can fly at great speed and dive from the sky to attack its prey.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0019",
+    "nationalDex": 19,
+    "slug": "rattata",
+    "name": {
+      "ru": "Раттата",
+      "en": "Rattata"
+    },
+    "type1": "normal",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "rattata-line",
+    "heightM": 0.3,
+    "weightKg": 3.5,
+    "generation": 1,
+    "ability": "Run Away",
+    "assets": {
+      "icon": "media/icons/0019.png",
+      "silhouette": "media/silhouettes/0019.png",
+      "artwork": "media/artwork/0019.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "У него очень острые зубы, которыми он грызёт практически всё; он быстро размножается.",
+      "en": "It has sharp teeth for gnawing almost anything, and it reproduces very quickly.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0020",
+    "nationalDex": 20,
+    "slug": "raticate",
+    "name": {
+      "ru": "Рэтикейт",
+      "en": "Raticate"
+    },
+    "type1": "normal",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "rattata-line",
+    "heightM": 0.7,
+    "weightKg": 18.5,
+    "generation": 1,
+    "ability": "Run Away",
+    "assets": {
+      "icon": "media/icons/0020.png",
+      "silhouette": "media/silhouettes/0020.png",
+      "artwork": "media/artwork/0020.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его длинные усы помогают сохранять равновесие, а перепончатые лапы позволяют хорошо плавать.",
+      "en": "Its long whiskers help it keep balance, while its webbed feet make it a good swimmer.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0021",
+    "nationalDex": 21,
+    "slug": "spearow",
+    "name": {
+      "ru": "Спироу",
+      "en": "Spearow"
+    },
+    "type1": "normal",
+    "type2": "flying",
+    "habitat": "rough-terrain",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "spearow-line",
+    "heightM": 0.3,
+    "weightKg": 2,
+    "generation": 1,
+    "ability": "Keen Eye",
+    "assets": {
+      "icon": "media/icons/0021.png",
+      "silhouette": "media/silhouettes/0021.png",
+      "artwork": "media/artwork/0021.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он часто собирается в стаи и громко кричит, предупреждая сородичей об опасности.",
+      "en": "It often gathers in flocks and cries loudly to warn others of danger.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0022",
+    "nationalDex": 22,
+    "slug": "fearow",
+    "name": {
+      "ru": "Фироу",
+      "en": "Fearow"
+    },
+    "type1": "normal",
+    "type2": "flying",
+    "habitat": "rough-terrain",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "spearow-line",
+    "heightM": 1.2,
+    "weightKg": 38,
+    "generation": 1,
+    "ability": "Keen Eye",
+    "assets": {
+      "icon": "media/icons/0022.png",
+      "silhouette": "media/silhouettes/0022.png",
+      "artwork": "media/artwork/0022.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его длинный клюв позволяет ловить добычу как на земле, так и под поверхностью воды.",
+      "en": "Its long beak lets it catch prey both on land and beneath the water's surface.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0023",
+    "nationalDex": 23,
+    "slug": "ekans",
+    "name": {
+      "ru": "Эканс",
+      "en": "Ekans"
+    },
+    "type1": "poison",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "ekans-line",
+    "heightM": 2,
+    "weightKg": 6.9,
+    "generation": 1,
+    "ability": "Intimidate",
+    "assets": {
+      "icon": "media/icons/0023.png",
+      "silhouette": "media/silhouettes/0023.png",
+      "artwork": "media/artwork/0023.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он высовывает раздвоенный язык, чтобы улавливать запахи и находить добычу в траве.",
+      "en": "It flicks its forked tongue to detect scents and find prey in the grass.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0024",
+    "nationalDex": 24,
+    "slug": "arbok",
+    "name": {
+      "ru": "Эрбок",
+      "en": "Arbok"
+    },
+    "type1": "poison",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "ekans-line",
+    "heightM": 3.5,
+    "weightKg": 65,
+    "generation": 1,
+    "ability": "Intimidate",
+    "assets": {
+      "icon": "media/icons/0024.png",
+      "silhouette": "media/silhouettes/0024.png",
+      "artwork": "media/artwork/0024.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Узор на его капюшоне напоминает страшное лицо и служит предупреждением для противников.",
+      "en": "The pattern on its hood resembles a frightening face and warns opponents to stay away.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0025",
+    "nationalDex": 25,
+    "slug": "pikachu",
+    "name": {
+      "ru": "Пикачу",
+      "en": "Pikachu"
+    },
+    "type1": "electric",
+    "type2": null,
+    "habitat": "forest",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "pichu-line",
+    "heightM": 0.4,
+    "weightKg": 6,
+    "generation": 1,
+    "ability": "Static",
+    "assets": {
+      "icon": "media/icons/0025.png",
+      "silhouette": "media/silhouettes/0025.png",
+      "artwork": "media/artwork/0025.png",
+      "card": "media/cards/0025.webp",
+      "tcgCardId": "base1-58",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Электричество накапливается в специальных мешочках на щеках и выпускается при опасности.",
+      "en": "It stores electricity in special cheek pouches and releases it when threatened.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0026",
+    "nationalDex": 26,
+    "slug": "raichu",
+    "name": {
+      "ru": "Райчу",
+      "en": "Raichu"
+    },
+    "type1": "electric",
+    "type2": null,
+    "habitat": "forest",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "pichu-line",
+    "heightM": 0.8,
+    "weightKg": 30,
+    "generation": 1,
+    "ability": "Static",
+    "assets": {
+      "icon": "media/icons/0026.png",
+      "silhouette": "media/silhouettes/0026.png",
+      "artwork": "media/artwork/0026.png",
+      "card": "media/cards/0026.webp",
+      "tcgCardId": "base1-14",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он накапливает электричество в хвосте и заземляется им, чтобы не ударить током самого себя.",
+      "en": "It stores electricity in its tail and grounds itself with it to avoid shocking its own body.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0027",
+    "nationalDex": 27,
+    "slug": "sandshrew",
+    "name": {
+      "ru": "Сэндшру",
+      "en": "Sandshrew"
+    },
+    "type1": "ground",
+    "type2": null,
+    "habitat": "rough-terrain",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "sandshrew-line",
+    "heightM": 0.6,
+    "weightKg": 12,
+    "generation": 1,
+    "ability": "Sand Veil",
+    "assets": {
+      "icon": "media/icons/0027.png",
+      "silhouette": "media/silhouettes/0027.png",
+      "artwork": "media/artwork/0027.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "При опасности он сворачивается в плотный шар, а его кожа способна впитывать влагу.",
+      "en": "When threatened, it curls into a tight ball, and its skin can absorb moisture.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0028",
+    "nationalDex": 28,
+    "slug": "sandslash",
+    "name": {
+      "ru": "Сэндслэш",
+      "en": "Sandslash"
+    },
+    "type1": "ground",
+    "type2": null,
+    "habitat": "rough-terrain",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "sandshrew-line",
+    "heightM": 1,
+    "weightKg": 29.5,
+    "generation": 1,
+    "ability": "Sand Veil",
+    "assets": {
+      "icon": "media/icons/0028.png",
+      "silhouette": "media/silhouettes/0028.png",
+      "artwork": "media/artwork/0028.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он сворачивается в колючий шар и взбирается по деревьям, цепляясь за кору когтями.",
+      "en": "It curls into a spiky ball and climbs trees by gripping the bark with its claws.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0029",
+    "nationalDex": 29,
+    "slug": "nidoran-f",
+    "name": {
+      "ru": "Нидоран♀",
+      "en": "Nidoran♀"
+    },
+    "type1": "poison",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "nidoran-f-line",
+    "heightM": 0.4,
+    "weightKg": 7,
+    "generation": 1,
+    "ability": "Poison Point",
+    "assets": {
+      "icon": "media/icons/0029.png",
+      "silhouette": "media/silhouettes/0029.png",
+      "artwork": "media/artwork/0029.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "У самок этого вида небольшой рог на лбу выделяет яд, а большие уши улавливают тихие звуки.",
+      "en": "The female's small forehead horn can release poison, while her large ears pick up faint sounds.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0030",
+    "nationalDex": 30,
+    "slug": "nidorina",
+    "name": {
+      "ru": "Нидорина",
+      "en": "Nidorina"
+    },
+    "type1": "poison",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "nidoran-f-line",
+    "heightM": 0.8,
+    "weightKg": 20,
+    "generation": 1,
+    "ability": "Poison Point",
+    "assets": {
+      "icon": "media/icons/0030.png",
+      "silhouette": "media/silhouettes/0030.png",
+      "artwork": "media/artwork/0030.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "После эволюции её рог временно перестаёт расти, а характер становится спокойнее.",
+      "en": "After evolving, its horn stops growing for a time, and it becomes more docile.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0031",
+    "nationalDex": 31,
+    "slug": "nidoqueen",
+    "name": {
+      "ru": "Нидоквин",
+      "en": "Nidoqueen"
+    },
+    "type1": "poison",
+    "type2": "ground",
+    "habitat": "grassland",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "nidoran-f-line",
+    "heightM": 1.3,
+    "weightKg": 60,
+    "generation": 1,
+    "ability": "Poison Point",
+    "assets": {
+      "icon": "media/icons/0031.png",
+      "silhouette": "media/silhouettes/0031.png",
+      "artwork": "media/artwork/0031.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Её крепкое тело и толстая кожа помогают защищать детёнышей от сильных атак.",
+      "en": "Its sturdy body and thick hide help it protect its young from powerful attacks.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0032",
+    "nationalDex": 32,
+    "slug": "nidoran-m",
+    "name": {
+      "ru": "Нидоран♂",
+      "en": "Nidoran♂"
+    },
+    "type1": "poison",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "nidoran-m-line",
+    "heightM": 0.5,
+    "weightKg": 9,
+    "generation": 1,
+    "ability": "Poison Point",
+    "assets": {
+      "icon": "media/icons/0032.png",
+      "silhouette": "media/silhouettes/0032.png",
+      "artwork": "media/artwork/0032.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "У самцов этого вида рог на лбу выделяет яд, а большие уши помогают определять направление звука.",
+      "en": "The male's forehead horn secretes poison, and its large ears help locate the source of sounds.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0033",
+    "nationalDex": 33,
+    "slug": "nidorino",
+    "name": {
+      "ru": "Нидорино",
+      "en": "Nidorino"
+    },
+    "type1": "poison",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "nidoran-m-line",
+    "heightM": 0.9,
+    "weightKg": 19.5,
+    "generation": 1,
+    "ability": "Poison Point",
+    "assets": {
+      "icon": "media/icons/0033.png",
+      "silhouette": "media/silhouettes/0033.png",
+      "artwork": "media/artwork/0033.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его рог выделяет яд, а сам он известен вспыльчивым и задиристым характером.",
+      "en": "Its horn releases poison, and it is known for its aggressive, hot-tempered nature.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0034",
+    "nationalDex": 34,
+    "slug": "nidoking",
+    "name": {
+      "ru": "Нидокинг",
+      "en": "Nidoking"
+    },
+    "type1": "poison",
+    "type2": "ground",
+    "habitat": "grassland",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "nidoran-m-line",
+    "heightM": 1.4,
+    "weightKg": 62,
+    "generation": 1,
+    "ability": "Poison Point",
+    "assets": {
+      "icon": "media/icons/0034.png",
+      "silhouette": "media/silhouettes/0034.png",
+      "artwork": "media/artwork/0034.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он способен пробивать камень рогом и сокрушать противников мощным хвостом.",
+      "en": "It can pierce rock with its horn and crush opponents with its powerful tail.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0035",
+    "nationalDex": 35,
+    "slug": "clefairy",
+    "name": {
+      "ru": "Клефейри",
+      "en": "Clefairy"
+    },
+    "type1": "fairy",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "pink"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "cleffa-line",
+    "heightM": 0.6,
+    "weightKg": 7.5,
+    "generation": 1,
+    "ability": "Cute Charm",
+    "assets": {
+      "icon": "media/icons/0035.png",
+      "silhouette": "media/silhouettes/0035.png",
+      "artwork": "media/artwork/0035.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Её небольшие крылья позволяют ей плавно парить, особенно при лунном свете.",
+      "en": "Its small wings let it drift gently through the air, especially in moonlight.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0036",
+    "nationalDex": 36,
+    "slug": "clefable",
+    "name": {
+      "ru": "Клефейбл",
+      "en": "Clefable"
+    },
+    "type1": "fairy",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "pink"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "cleffa-line",
+    "heightM": 1.3,
+    "weightKg": 40,
+    "generation": 1,
+    "ability": "Cute Charm",
+    "assets": {
+      "icon": "media/icons/0036.png",
+      "silhouette": "media/silhouettes/0036.png",
+      "artwork": "media/artwork/0036.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Она передвигается почти бесшумно и обладает настолько чутким слухом, что замечает далёкие звуки.",
+      "en": "It moves almost silently and has such sensitive hearing that it can detect distant sounds.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0037",
+    "nationalDex": 37,
+    "slug": "vulpix",
+    "name": {
+      "ru": "Вульпикс",
+      "en": "Vulpix"
+    },
+    "type1": "fire",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "vulpix-line",
+    "heightM": 0.6,
+    "weightKg": 9.9,
+    "generation": 1,
+    "ability": "Flash Fire",
+    "assets": {
+      "icon": "media/icons/0037.png",
+      "silhouette": "media/silhouettes/0037.png",
+      "artwork": "media/artwork/0037.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Родившись с одним белым хвостом, со временем он отращивает ещё пять.",
+      "en": "It is born with one white tail and grows five more as it gets older.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0038",
+    "nationalDex": 38,
+    "slug": "ninetales",
+    "name": {
+      "ru": "Найнтейлс",
+      "en": "Ninetales"
+    },
+    "type1": "fire",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "vulpix-line",
+    "heightM": 1.1,
+    "weightKg": 19.9,
+    "generation": 1,
+    "ability": "Flash Fire",
+    "assets": {
+      "icon": "media/icons/0038.png",
+      "silhouette": "media/silhouettes/0038.png",
+      "artwork": "media/artwork/0038.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Считается, что этот покемон может прожить тысячу лет, а каждый из его девяти хвостов обладает мистической силой.",
+      "en": "It is said to live for a thousand years, and each of its nine tails has mystical power.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0039",
+    "nationalDex": 39,
+    "slug": "jigglypuff",
+    "name": {
+      "ru": "Джигглипуф",
+      "en": "Jigglypuff"
+    },
+    "type1": "normal",
+    "type2": "fairy",
+    "habitat": "grassland",
+    "colors": [
+      "pink"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "igglybuff-line",
+    "heightM": 0.5,
+    "weightKg": 5.5,
+    "generation": 1,
+    "ability": "Cute Charm",
+    "assets": {
+      "icon": "media/icons/0039.png",
+      "silhouette": "media/silhouettes/0039.png",
+      "artwork": "media/artwork/0039.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он поёт колыбельную, управляя дыханием так, чтобы мелодия не прерывалась.",
+      "en": "It sings lullabies and controls its breathing so the melody never breaks.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0040",
+    "nationalDex": 40,
+    "slug": "wigglytuff",
+    "name": {
+      "ru": "Вигглитаф",
+      "en": "Wigglytuff"
+    },
+    "type1": "normal",
+    "type2": "fairy",
+    "habitat": "grassland",
+    "colors": [
+      "pink"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "igglybuff-line",
+    "heightM": 1,
+    "weightKg": 12,
+    "generation": 1,
+    "ability": "Cute Charm",
+    "assets": {
+      "icon": "media/icons/0040.png",
+      "silhouette": "media/silhouettes/0040.png",
+      "artwork": "media/artwork/0040.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его мягкая шерсть очень упругая, а тело может сильно увеличиваться, когда он набирает воздух.",
+      "en": "Its soft fur is highly elastic, and its body can expand greatly when it takes in air.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0041",
+    "nationalDex": 41,
+    "slug": "zubat",
+    "name": {
+      "ru": "Зубат",
+      "en": "Zubat"
+    },
+    "type1": "poison",
+    "type2": "flying",
+    "habitat": "cave",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "zubat-line",
+    "heightM": 0.8,
+    "weightKg": 7.5,
+    "generation": 1,
+    "ability": "Inner Focus",
+    "assets": {
+      "icon": "media/icons/0041.png",
+      "silhouette": "media/silhouettes/0041.png",
+      "artwork": "media/artwork/0041.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "У него нет глаз, поэтому он ориентируется в темноте с помощью ультразвуковых волн.",
+      "en": "It has no eyes and navigates in the dark by using ultrasonic waves.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0042",
+    "nationalDex": 42,
+    "slug": "golbat",
+    "name": {
+      "ru": "Голбат",
+      "en": "Golbat"
+    },
+    "type1": "poison",
+    "type2": "flying",
+    "habitat": "cave",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "zubat-line",
+    "heightM": 1.6,
+    "weightKg": 55,
+    "generation": 1,
+    "ability": "Inner Focus",
+    "assets": {
+      "icon": "media/icons/0042.png",
+      "silhouette": "media/silhouettes/0042.png",
+      "artwork": "media/artwork/0042.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он прокусывает кожу жертвы клыками и высасывает кровь, иногда выпивая очень много за один раз.",
+      "en": "It pierces its prey with its fangs and drinks blood, sometimes taking a very large amount at once.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0043",
+    "nationalDex": 43,
+    "slug": "oddish",
+    "name": {
+      "ru": "Оддиш",
+      "en": "Oddish"
+    },
+    "type1": "grass",
+    "type2": "poison",
+    "habitat": "grassland",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "oddish-line",
+    "heightM": 0.5,
+    "weightKg": 5.4,
+    "generation": 1,
+    "ability": "Chlorophyll",
+    "assets": {
+      "icon": "media/icons/0043.png",
+      "silhouette": "media/silhouettes/0043.png",
+      "artwork": "media/artwork/0043.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Днём он зарывается в землю, а ночью выходит на поверхность, чтобы искать питательные вещества.",
+      "en": "It buries itself in the ground during the day and comes out at night to seek nutrients.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0044",
+    "nationalDex": 44,
+    "slug": "gloom",
+    "name": {
+      "ru": "Глум",
+      "en": "Gloom"
+    },
+    "type1": "grass",
+    "type2": "poison",
+    "habitat": "grassland",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "oddish-line",
+    "heightM": 0.8,
+    "weightKg": 8.6,
+    "generation": 1,
+    "ability": "Chlorophyll",
+    "assets": {
+      "icon": "media/icons/0044.png",
+      "silhouette": "media/silhouettes/0044.png",
+      "artwork": "media/artwork/0044.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его макушка выделяет сладкий нектар с резким запахом, привлекающим насекомых.",
+      "en": "The top of its head produces sweet nectar with a strong smell that attracts insects.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0045",
+    "nationalDex": 45,
+    "slug": "vileplume",
+    "name": {
+      "ru": "Вайлплум",
+      "en": "Vileplume"
+    },
+    "type1": "grass",
+    "type2": "poison",
+    "habitat": "grassland",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "oddish-line",
+    "heightM": 1.2,
+    "weightKg": 18.6,
+    "generation": 1,
+    "ability": "Chlorophyll",
+    "assets": {
+      "icon": "media/icons/0045.png",
+      "silhouette": "media/silhouettes/0045.png",
+      "artwork": "media/artwork/0045.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его огромные лепестки распространяют ядовитую пыльцу, способную вызвать сильную аллергию.",
+      "en": "Its enormous petals release poisonous pollen that can cause severe allergic reactions.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0046",
+    "nationalDex": 46,
+    "slug": "paras",
+    "name": {
+      "ru": "Парас",
+      "en": "Paras"
+    },
+    "type1": "bug",
+    "type2": "grass",
+    "habitat": "forest",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "paras-line",
+    "heightM": 0.3,
+    "weightKg": 5.4,
+    "generation": 1,
+    "ability": "Effect Spore",
+    "assets": {
+      "icon": "media/icons/0046.png",
+      "silhouette": "media/silhouettes/0046.png",
+      "artwork": "media/artwork/0046.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "На его спине растут грибы-паразиты, чьи споры он распространяет вокруг себя.",
+      "en": "Parasitic mushrooms grow on its back, and it spreads their spores around the area.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0047",
+    "nationalDex": 47,
+    "slug": "parasect",
+    "name": {
+      "ru": "Парасект",
+      "en": "Parasect"
+    },
+    "type1": "bug",
+    "type2": "grass",
+    "habitat": "forest",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "paras-line",
+    "heightM": 1,
+    "weightKg": 29.5,
+    "generation": 1,
+    "ability": "Effect Spore",
+    "assets": {
+      "icon": "media/icons/0047.png",
+      "silhouette": "media/silhouettes/0047.png",
+      "artwork": "media/artwork/0047.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Грибы на его спине управляют почти всем телом, а сам он распространяет ядовитые споры.",
+      "en": "The mushrooms on its back control almost its entire body, and it releases poisonous spores.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0048",
+    "nationalDex": 48,
+    "slug": "venonat",
+    "name": {
+      "ru": "Венонат",
+      "en": "Venonat"
+    },
+    "type1": "bug",
+    "type2": "poison",
+    "habitat": "forest",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "venonat-line",
+    "heightM": 1,
+    "weightKg": 30,
+    "generation": 1,
+    "ability": "Compound Eyes",
+    "assets": {
+      "icon": "media/icons/0048.png",
+      "silhouette": "media/silhouettes/0048.png",
+      "artwork": "media/artwork/0048.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его большие красные глаза работают как радар и помогают замечать добычу в темноте.",
+      "en": "Its large red eyes act like radar and help it spot prey in the dark.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0049",
+    "nationalDex": 49,
+    "slug": "venomoth",
+    "name": {
+      "ru": "Веномот",
+      "en": "Venomoth"
+    },
+    "type1": "bug",
+    "type2": "poison",
+    "habitat": "forest",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "venonat-line",
+    "heightM": 1.5,
+    "weightKg": 12.5,
+    "generation": 1,
+    "ability": "Shield Dust",
+    "assets": {
+      "icon": "media/icons/0049.png",
+      "silhouette": "media/silhouettes/0049.png",
+      "artwork": "media/artwork/0049.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Пыльца на его крыльях может вызывать сонливость и отравление у противников.",
+      "en": "The powder on its wings can make opponents sleepy or poison them.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0050",
+    "nationalDex": 50,
+    "slug": "diglett",
+    "name": {
+      "ru": "Диглетт",
+      "en": "Diglett"
+    },
+    "type1": "ground",
+    "type2": null,
+    "habitat": "cave",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "diglett-line",
+    "heightM": 0.2,
+    "weightKg": 0.8,
+    "generation": 1,
+    "ability": "Sand Veil",
+    "assets": {
+      "icon": "media/icons/0050.png",
+      "silhouette": "media/silhouettes/0050.png",
+      "artwork": "media/artwork/0050.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он проводит большую часть времени под землёй и оставляет на поверхности небольшие холмики.",
+      "en": "It spends most of its time underground and leaves small mounds on the surface.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0051",
+    "nationalDex": 51,
+    "slug": "dugtrio",
+    "name": {
+      "ru": "Дагтрио",
+      "en": "Dugtrio"
+    },
+    "type1": "ground",
+    "type2": null,
+    "habitat": "cave",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "diglett-line",
+    "heightM": 0.7,
+    "weightKg": 33.3,
+    "generation": 1,
+    "ability": "Sand Veil",
+    "assets": {
+      "icon": "media/icons/0051.png",
+      "silhouette": "media/silhouettes/0051.png",
+      "artwork": "media/artwork/0051.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Три головы этого покемона соединены одним телом, а его подземные туннели могут быть очень глубокими.",
+      "en": "This Pokémon has three heads joined to one body, and it can dig very deep underground tunnels.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0052",
+    "nationalDex": 52,
+    "slug": "meowth",
+    "name": {
+      "ru": "Мяут",
+      "en": "Meowth"
+    },
+    "type1": "normal",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "meowth-line",
+    "heightM": 0.4,
+    "weightKg": 4.2,
+    "generation": 1,
+    "ability": "Pickup",
+    "assets": {
+      "icon": "media/icons/0052.png",
+      "silhouette": "media/silhouettes/0052.png",
+      "artwork": "media/artwork/0052.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он особенно любит блестящие круглые предметы и часто ворует монеты, чтобы играть с ними.",
+      "en": "It especially likes shiny round objects and often steals coins to play with them.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0053",
+    "nationalDex": 53,
+    "slug": "persian",
+    "name": {
+      "ru": "Персиан",
+      "en": "Persian"
+    },
+    "type1": "normal",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "meowth-line",
+    "heightM": 1,
+    "weightKg": 32,
+    "generation": 1,
+    "ability": "Limber",
+    "assets": {
+      "icon": "media/icons/0053.png",
+      "silhouette": "media/silhouettes/0053.png",
+      "artwork": "media/artwork/0053.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его роскошная шерсть и драгоценный камень на лбу делают его внешность узнаваемой.",
+      "en": "Its luxurious fur and the jewel on its forehead make it easy to recognize.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0054",
+    "nationalDex": 54,
+    "slug": "psyduck",
+    "name": {
+      "ru": "Псидак",
+      "en": "Psyduck"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "psyduck-line",
+    "heightM": 0.8,
+    "weightKg": 19.6,
+    "generation": 1,
+    "ability": "Damp",
+    "assets": {
+      "icon": "media/icons/0054.png",
+      "silhouette": "media/silhouettes/0054.png",
+      "artwork": "media/artwork/0054.png",
+      "card": "media/cards/0054.webp",
+      "tcgCardId": "base3-53",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Из-за постоянных головных болей он иногда выпускает психическую энергию, не контролируя её.",
+      "en": "Because of its constant headaches, it sometimes releases psychic energy without meaning to.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0055",
+    "nationalDex": 55,
+    "slug": "golduck",
+    "name": {
+      "ru": "Голдак",
+      "en": "Golduck"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "psyduck-line",
+    "heightM": 1.7,
+    "weightKg": 76.6,
+    "generation": 1,
+    "ability": "Damp",
+    "assets": {
+      "icon": "media/icons/0055.png",
+      "silhouette": "media/silhouettes/0055.png",
+      "artwork": "media/artwork/0055.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он отлично плавает и использует психические способности, а красный камень на лбу светится при их применении.",
+      "en": "It is an excellent swimmer and uses psychic powers; the red gem on its forehead glows when it does.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0056",
+    "nationalDex": 56,
+    "slug": "mankey",
+    "name": {
+      "ru": "Манки",
+      "en": "Mankey"
+    },
+    "type1": "fighting",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "mankey-line",
+    "heightM": 0.5,
+    "weightKg": 28,
+    "generation": 1,
+    "ability": "Vital Spirit",
+    "assets": {
+      "icon": "media/icons/0056.png",
+      "silhouette": "media/silhouettes/0056.png",
+      "artwork": "media/artwork/0056.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он вспыльчив и быстро приходит в ярость, а его настроение может передаваться всей стае.",
+      "en": "It has a short temper and quickly becomes furious, spreading its anger through the troop.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0057",
+    "nationalDex": 57,
+    "slug": "primeape",
+    "name": {
+      "ru": "Праймейп",
+      "en": "Primeape"
+    },
+    "type1": "fighting",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "mankey-line",
+    "heightM": 1,
+    "weightKg": 32,
+    "generation": 1,
+    "ability": "Vital Spirit",
+    "assets": {
+      "icon": "media/icons/0057.png",
+      "silhouette": "media/silhouettes/0057.png",
+      "artwork": "media/artwork/0057.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его ярость настолько сильна, что даже после эволюции он продолжает преследовать обидчика.",
+      "en": "Its rage is so intense that even after evolving it may keep chasing whoever angered it.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0058",
+    "nationalDex": 58,
+    "slug": "growlithe",
+    "name": {
+      "ru": "Гроулит",
+      "en": "Growlithe"
+    },
+    "type1": "fire",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "growlithe-line",
+    "heightM": 0.7,
+    "weightKg": 19,
+    "generation": 1,
+    "ability": "Intimidate",
+    "assets": {
+      "icon": "media/icons/0058.png",
+      "silhouette": "media/silhouettes/0058.png",
+      "artwork": "media/artwork/0058.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он очень предан тренеру и обладает настолько острым обонянием, что различает запахи на больших расстояниях.",
+      "en": "It is very loyal to its Trainer and has a keen sense of smell that can distinguish scents from far away.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0059",
+    "nationalDex": 59,
+    "slug": "arcanine",
+    "name": {
+      "ru": "Арканайн",
+      "en": "Arcanine"
+    },
+    "type1": "fire",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "growlithe-line",
+    "heightM": 1.9,
+    "weightKg": 155,
+    "generation": 1,
+    "ability": "Intimidate",
+    "assets": {
+      "icon": "media/icons/0059.png",
+      "silhouette": "media/silhouettes/0059.png",
+      "artwork": "media/artwork/0059.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он известен своей грацией и способен долго бежать на высокой скорости, не сбавляя темпа.",
+      "en": "It is known for its grace and can run at high speed for long distances without slowing down.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0060",
+    "nationalDex": 60,
+    "slug": "poliwag",
+    "name": {
+      "ru": "Поливаг",
+      "en": "Poliwag"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "poliwag-line",
+    "heightM": 0.6,
+    "weightKg": 12.4,
+    "generation": 1,
+    "ability": "Water Absorb",
+    "assets": {
+      "icon": "media/icons/0060.png",
+      "silhouette": "media/silhouettes/0060.png",
+      "artwork": "media/artwork/0060.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "На его животе видна спираль внутренних органов сквозь тонкую кожу, а сам он превосходно плавает.",
+      "en": "The spiral of its internal organs can be seen through its thin skin, and it is an excellent swimmer.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0061",
+    "nationalDex": 61,
+    "slug": "poliwhirl",
+    "name": {
+      "ru": "Поливирл",
+      "en": "Poliwhirl"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "poliwag-line",
+    "heightM": 1,
+    "weightKg": 20,
+    "generation": 1,
+    "ability": "Water Absorb",
+    "assets": {
+      "icon": "media/icons/0061.png",
+      "silhouette": "media/silhouettes/0061.png",
+      "artwork": "media/artwork/0061.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его спиральный рисунок на животе может завораживать противников, а кожа всегда остаётся влажной.",
+      "en": "The spiral pattern on its belly can mesmerize opponents, and its skin always stays moist.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0062",
+    "nationalDex": 62,
+    "slug": "poliwrath",
+    "name": {
+      "ru": "Полирэт",
+      "en": "Poliwrath"
+    },
+    "type1": "water",
+    "type2": "fighting",
+    "habitat": "waters-edge",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "poliwag-line",
+    "heightM": 1.3,
+    "weightKg": 54,
+    "generation": 1,
+    "ability": "Water Absorb",
+    "assets": {
+      "icon": "media/icons/0062.png",
+      "silhouette": "media/silhouettes/0062.png",
+      "artwork": "media/artwork/0062.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его мощные мышцы позволяют ему плавать даже в бурных морях, практически не уставая.",
+      "en": "Its powerful muscles let it swim through rough seas without tiring easily.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0063",
+    "nationalDex": 63,
+    "slug": "abra",
+    "name": {
+      "ru": "Абра",
+      "en": "Abra"
+    },
+    "type1": "psychic",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "abra-line",
+    "heightM": 0.9,
+    "weightKg": 19.5,
+    "generation": 1,
+    "ability": "Synchronize",
+    "assets": {
+      "icon": "media/icons/0063.png",
+      "silhouette": "media/silhouettes/0063.png",
+      "artwork": "media/artwork/0063.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он спит около восемнадцати часов в сутки и телепортируется, если чувствует опасность.",
+      "en": "It sleeps for about eighteen hours a day and teleports when it senses danger.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0064",
+    "nationalDex": 64,
+    "slug": "kadabra",
+    "name": {
+      "ru": "Кадабра",
+      "en": "Kadabra"
+    },
+    "type1": "psychic",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "abra-line",
+    "heightM": 1.3,
+    "weightKg": 56.5,
+    "generation": 1,
+    "ability": "Synchronize",
+    "assets": {
+      "icon": "media/icons/0064.png",
+      "silhouette": "media/silhouettes/0064.png",
+      "artwork": "media/artwork/0064.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его психические способности настолько сильны, что рядом с ним иногда начинают идти вспять часы.",
+      "en": "Its psychic powers are so strong that clocks sometimes run backward near it.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0065",
+    "nationalDex": 65,
+    "slug": "alakazam",
+    "name": {
+      "ru": "Алаказам",
+      "en": "Alakazam"
+    },
+    "type1": "psychic",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "abra-line",
+    "heightM": 1.5,
+    "weightKg": 48,
+    "generation": 1,
+    "ability": "Synchronize",
+    "assets": {
+      "icon": "media/icons/0065.png",
+      "silhouette": "media/silhouettes/0065.png",
+      "artwork": "media/artwork/0065.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его мозг постоянно развивается, а психические способности позволяют ему запоминать огромное количество информации.",
+      "en": "Its brain keeps developing, and its psychic abilities let it remember enormous amounts of information.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0066",
+    "nationalDex": 66,
+    "slug": "machop",
+    "name": {
+      "ru": "Мачоп",
+      "en": "Machop"
+    },
+    "type1": "fighting",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "gray"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "machop-line",
+    "heightM": 0.8,
+    "weightKg": 19.5,
+    "generation": 1,
+    "ability": "Guts",
+    "assets": {
+      "icon": "media/icons/0066.png",
+      "silhouette": "media/silhouettes/0066.png",
+      "artwork": "media/artwork/0066.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он постоянно тренируется и способен поднимать тяжёлые камни, несмотря на небольшой рост.",
+      "en": "It trains constantly and can lift heavy rocks despite its small size.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0067",
+    "nationalDex": 67,
+    "slug": "machoke",
+    "name": {
+      "ru": "Мачоук",
+      "en": "Machoke"
+    },
+    "type1": "fighting",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "gray"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "machop-line",
+    "heightM": 1.5,
+    "weightKg": 70.5,
+    "generation": 1,
+    "ability": "Guts",
+    "assets": {
+      "icon": "media/icons/0067.png",
+      "silhouette": "media/silhouettes/0067.png",
+      "artwork": "media/artwork/0067.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Чтобы сдерживать собственную силу, он носит специальный пояс, ограничивающий мышцы.",
+      "en": "It wears a special belt that restrains its muscles and helps control its own strength.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0068",
+    "nationalDex": 68,
+    "slug": "machamp",
+    "name": {
+      "ru": "Мачамп",
+      "en": "Machamp"
+    },
+    "type1": "fighting",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "gray"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "machop-line",
+    "heightM": 1.6,
+    "weightKg": 130,
+    "generation": 1,
+    "ability": "Guts",
+    "assets": {
+      "icon": "media/icons/0068.png",
+      "silhouette": "media/silhouettes/0068.png",
+      "artwork": "media/artwork/0068.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "У него четыре руки, которыми он может наносить множество ударов за очень короткое время.",
+      "en": "It has four arms and can throw a large number of punches in a very short time.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0069",
+    "nationalDex": 69,
+    "slug": "bellsprout",
+    "name": {
+      "ru": "Беллспраут",
+      "en": "Bellsprout"
+    },
+    "type1": "grass",
+    "type2": "poison",
+    "habitat": "forest",
+    "colors": [
+      "green"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "bellsprout-line",
+    "heightM": 0.7,
+    "weightKg": 4,
+    "generation": 1,
+    "ability": "Chlorophyll",
+    "assets": {
+      "icon": "media/icons/0069.png",
+      "silhouette": "media/silhouettes/0069.png",
+      "artwork": "media/artwork/0069.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его тонкое тело похоже на стебель растения, а корни помогают ему получать воду из почвы.",
+      "en": "Its slender body resembles a plant stem, and its roots help it draw water from the soil.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0070",
+    "nationalDex": 70,
+    "slug": "weepinbell",
+    "name": {
+      "ru": "Випинбелл",
+      "en": "Weepinbell"
+    },
+    "type1": "grass",
+    "type2": "poison",
+    "habitat": "forest",
+    "colors": [
+      "green"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "bellsprout-line",
+    "heightM": 1,
+    "weightKg": 6.4,
+    "generation": 1,
+    "ability": "Chlorophyll",
+    "assets": {
+      "icon": "media/icons/0070.png",
+      "silhouette": "media/silhouettes/0070.png",
+      "artwork": "media/artwork/0070.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его листья выделяют едкую жидкость, которой он защищается от врагов.",
+      "en": "The leaves on its head produce a corrosive liquid that it uses for defense.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0071",
+    "nationalDex": 71,
+    "slug": "victreebel",
+    "name": {
+      "ru": "Виктрибелл",
+      "en": "Victreebel"
+    },
+    "type1": "grass",
+    "type2": "poison",
+    "habitat": "forest",
+    "colors": [
+      "green"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "bellsprout-line",
+    "heightM": 1.7,
+    "weightKg": 15.5,
+    "generation": 1,
+    "ability": "Chlorophyll",
+    "assets": {
+      "icon": "media/icons/0071.png",
+      "silhouette": "media/silhouettes/0071.png",
+      "artwork": "media/artwork/0071.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он заманивает добычу сладким ароматом и затягивает её в пасть, наполненную пищеварительной жидкостью.",
+      "en": "It lures prey with a sweet scent and pulls it into a mouth filled with digestive fluid.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0072",
+    "nationalDex": 72,
+    "slug": "tentacool",
+    "name": {
+      "ru": "Тентакул",
+      "en": "Tentacool"
+    },
+    "type1": "water",
+    "type2": "poison",
+    "habitat": "sea",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "tentacool-line",
+    "heightM": 0.9,
+    "weightKg": 45.5,
+    "generation": 1,
+    "ability": "Clear Body",
+    "assets": {
+      "icon": "media/icons/0072.png",
+      "silhouette": "media/silhouettes/0072.png",
+      "artwork": "media/artwork/0072.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Большую часть тела этого покемона составляет вода, а его щупальца могут отравлять прикосновением.",
+      "en": "Most of this Pokémon's body is made of water, and its tentacles can poison on contact.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0073",
+    "nationalDex": 73,
+    "slug": "tentacruel",
+    "name": {
+      "ru": "Тентакруэль",
+      "en": "Tentacruel"
+    },
+    "type1": "water",
+    "type2": "poison",
+    "habitat": "sea",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "tentacool-line",
+    "heightM": 1.6,
+    "weightKg": 55,
+    "generation": 1,
+    "ability": "Clear Body",
+    "assets": {
+      "icon": "media/icons/0073.png",
+      "silhouette": "media/silhouettes/0073.png",
+      "artwork": "media/artwork/0073.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "У него множество ядовитых щупалец, которые он использует, чтобы хватать добычу в воде.",
+      "en": "It has many poisonous tentacles that it uses to catch prey in the water.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0074",
+    "nationalDex": 74,
+    "slug": "geodude",
+    "name": {
+      "ru": "Джеодуд",
+      "en": "Geodude"
+    },
+    "type1": "rock",
+    "type2": "ground",
+    "habitat": "mountain",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "geodude-line",
+    "heightM": 0.4,
+    "weightKg": 20,
+    "generation": 1,
+    "ability": "Rock Head",
+    "assets": {
+      "icon": "media/icons/0074.png",
+      "silhouette": "media/silhouettes/0074.png",
+      "artwork": "media/artwork/0074.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он выглядит как обычный камень, поэтому путешественники нередко случайно наступают на него.",
+      "en": "It looks like an ordinary rock, so hikers sometimes accidentally step on it.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0075",
+    "nationalDex": 75,
+    "slug": "graveler",
+    "name": {
+      "ru": "Гравелер",
+      "en": "Graveler"
+    },
+    "type1": "rock",
+    "type2": "ground",
+    "habitat": "mountain",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "geodude-line",
+    "heightM": 1,
+    "weightKg": 105,
+    "generation": 1,
+    "ability": "Rock Head",
+    "assets": {
+      "icon": "media/icons/0075.png",
+      "silhouette": "media/silhouettes/0075.png",
+      "artwork": "media/artwork/0075.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он катится с горных склонов, почти не обращая внимания на препятствия на своём пути.",
+      "en": "It rolls down mountain slopes and barely pays attention to obstacles in its path.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0076",
+    "nationalDex": 76,
+    "slug": "golem",
+    "name": {
+      "ru": "Голем",
+      "en": "Golem"
+    },
+    "type1": "rock",
+    "type2": "ground",
+    "habitat": "mountain",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "geodude-line",
+    "heightM": 1.4,
+    "weightKg": 300,
+    "generation": 1,
+    "ability": "Rock Head",
+    "assets": {
+      "icon": "media/icons/0076.png",
+      "silhouette": "media/silhouettes/0076.png",
+      "artwork": "media/artwork/0076.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его каменное тело настолько прочное, что он выдерживает взрывы и сильные удары.",
+      "en": "Its rocky body is so tough that it can withstand explosions and powerful blows.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0077",
+    "nationalDex": 77,
+    "slug": "ponyta",
+    "name": {
+      "ru": "Понита",
+      "en": "Ponyta"
+    },
+    "type1": "fire",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "ponyta-line",
+    "heightM": 1,
+    "weightKg": 30,
+    "generation": 1,
+    "ability": "Run Away",
+    "assets": {
+      "icon": "media/icons/0077.png",
+      "silhouette": "media/silhouettes/0077.png",
+      "artwork": "media/artwork/0077.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Сразу после рождения он ещё слаб, но быстро учится стоять и бегать на своих ногах.",
+      "en": "It is weak just after birth, but quickly learns to stand and run on its own legs.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0078",
+    "nationalDex": 78,
+    "slug": "rapidash",
+    "name": {
+      "ru": "Рапидаш",
+      "en": "Rapidash"
+    },
+    "type1": "fire",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "ponyta-line",
+    "heightM": 1.7,
+    "weightKg": 95,
+    "generation": 1,
+    "ability": "Run Away",
+    "assets": {
+      "icon": "media/icons/0078.png",
+      "silhouette": "media/silhouettes/0078.png",
+      "artwork": "media/artwork/0078.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он способен скакать с невероятной скоростью, оставляя за собой след из огненных вспышек.",
+      "en": "It can gallop at incredible speed, leaving flashes of fire behind it.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0079",
+    "nationalDex": 79,
+    "slug": "slowpoke",
+    "name": {
+      "ru": "Слоупок",
+      "en": "Slowpoke"
+    },
+    "type1": "water",
+    "type2": "psychic",
+    "habitat": "waters-edge",
+    "colors": [
+      "pink"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "slowpoke-line",
+    "heightM": 1.2,
+    "weightKg": 36,
+    "generation": 1,
+    "ability": "Oblivious",
+    "assets": {
+      "icon": "media/icons/0079.png",
+      "silhouette": "media/silhouettes/0079.png",
+      "artwork": "media/artwork/0079.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его движения очень медлительны, а хвост он иногда использует как наживку для ловли рыбы.",
+      "en": "It moves very slowly and sometimes uses its tail as bait to catch fish.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0080",
+    "nationalDex": 80,
+    "slug": "slowbro",
+    "name": {
+      "ru": "Слоубро",
+      "en": "Slowbro"
+    },
+    "type1": "water",
+    "type2": "psychic",
+    "habitat": "waters-edge",
+    "colors": [
+      "pink"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "slowpoke-line",
+    "heightM": 1.6,
+    "weightKg": 78.5,
+    "generation": 1,
+    "ability": "Oblivious",
+    "assets": {
+      "icon": "media/icons/0080.png",
+      "silhouette": "media/silhouettes/0080.png",
+      "artwork": "media/artwork/0080.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "На его хвосте живёт ракушка, которая влияет на поведение и способности самого покемона.",
+      "en": "A shellfish lives on its tail, influencing the Pokémon's behavior and abilities.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0081",
+    "nationalDex": 81,
+    "slug": "magnemite",
+    "name": {
+      "ru": "Магнемайт",
+      "en": "Magnemite"
+    },
+    "type1": "electric",
+    "type2": "steel",
+    "habitat": "rough-terrain",
+    "colors": [
+      "gray"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "magnemite-line",
+    "heightM": 0.3,
+    "weightKg": 6,
+    "generation": 1,
+    "ability": "Magnet Pull",
+    "assets": {
+      "icon": "media/icons/0081.png",
+      "silhouette": "media/silhouettes/0081.png",
+      "artwork": "media/artwork/0081.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он состоит из магнитных частиц и удерживается в воздухе электромагнитными силами.",
+      "en": "It is made of magnetic particles and floats using electromagnetic forces.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0082",
+    "nationalDex": 82,
+    "slug": "magneton",
+    "name": {
+      "ru": "Магнетон",
+      "en": "Magneton"
+    },
+    "type1": "electric",
+    "type2": "steel",
+    "habitat": "rough-terrain",
+    "colors": [
+      "gray"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "magnemite-line",
+    "heightM": 1,
+    "weightKg": 60,
+    "generation": 1,
+    "ability": "Magnet Pull",
+    "assets": {
+      "icon": "media/icons/0082.png",
+      "silhouette": "media/silhouettes/0082.png",
+      "artwork": "media/artwork/0082.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Это объединение трёх Магнемайтов, чьи магнитные поля усиливают друг друга.",
+      "en": "It is a fusion of three Magnemite whose magnetic fields strengthen one another.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0083",
+    "nationalDex": 83,
+    "slug": "farfetchd",
+    "name": {
+      "ru": "Фарфетчд",
+      "en": "Farfetch’d"
+    },
+    "type1": "normal",
+    "type2": "flying",
+    "habitat": "grassland",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "farfetchd-line",
+    "heightM": 0.8,
+    "weightKg": 15,
+    "generation": 1,
+    "ability": "Keen Eye",
+    "assets": {
+      "icon": "media/icons/0083.png",
+      "silhouette": "media/silhouettes/0083.png",
+      "artwork": "media/artwork/0083.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он всегда носит с собой лук-порей, который использует как оружие и очень бережёт.",
+      "en": "It always carries a leek, which it uses as a weapon and carefully protects.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0084",
+    "nationalDex": 84,
+    "slug": "doduo",
+    "name": {
+      "ru": "Додуо",
+      "en": "Doduo"
+    },
+    "type1": "normal",
+    "type2": "flying",
+    "habitat": "grassland",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "doduo-line",
+    "heightM": 1.4,
+    "weightKg": 39.2,
+    "generation": 1,
+    "ability": "Run Away",
+    "assets": {
+      "icon": "media/icons/0084.png",
+      "silhouette": "media/silhouettes/0084.png",
+      "artwork": "media/artwork/0084.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "У него две головы, которые спят по очереди, поэтому одна всегда остаётся настороже.",
+      "en": "It has two heads that take turns sleeping, so one is always alert.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0085",
+    "nationalDex": 85,
+    "slug": "dodrio",
+    "name": {
+      "ru": "Додрио",
+      "en": "Dodrio"
+    },
+    "type1": "normal",
+    "type2": "flying",
+    "habitat": "grassland",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "doduo-line",
+    "heightM": 1.8,
+    "weightKg": 85.2,
+    "generation": 1,
+    "ability": "Run Away",
+    "assets": {
+      "icon": "media/icons/0085.png",
+      "silhouette": "media/silhouettes/0085.png",
+      "artwork": "media/artwork/0085.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "У него три головы с разными характерами, и каждая может думать самостоятельно.",
+      "en": "It has three heads with different personalities, and each can think independently.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0086",
+    "nationalDex": 86,
+    "slug": "seel",
+    "name": {
+      "ru": "Сил",
+      "en": "Seel"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "sea",
+    "colors": [
+      "white"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "seel-line",
+    "heightM": 1.1,
+    "weightKg": 90,
+    "generation": 1,
+    "ability": "Thick Fat",
+    "assets": {
+      "icon": "media/icons/0086.png",
+      "silhouette": "media/silhouettes/0086.png",
+      "artwork": "media/artwork/0086.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он живёт в холодных морях, а своим острым рогом может пробивать лёд.",
+      "en": "It lives in cold seas and can break through ice with its sharp horn.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0087",
+    "nationalDex": 87,
+    "slug": "dewgong",
+    "name": {
+      "ru": "Дьюгонг",
+      "en": "Dewgong"
+    },
+    "type1": "water",
+    "type2": "ice",
+    "habitat": "sea",
+    "colors": [
+      "white"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "seel-line",
+    "heightM": 1.7,
+    "weightKg": 120,
+    "generation": 1,
+    "ability": "Thick Fat",
+    "assets": {
+      "icon": "media/icons/0087.png",
+      "silhouette": "media/silhouettes/0087.png",
+      "artwork": "media/artwork/0087.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его белая шкура помогает сливаться со снегом, а он любит отдыхать на ледяных поверхностях.",
+      "en": "Its white hide helps it blend into snow, and it likes resting on icy surfaces.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0088",
+    "nationalDex": 88,
+    "slug": "grimer",
+    "name": {
+      "ru": "Граймер",
+      "en": "Grimer"
+    },
+    "type1": "poison",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "grimer-line",
+    "heightM": 0.9,
+    "weightKg": 30,
+    "generation": 1,
+    "ability": "Stench",
+    "assets": {
+      "icon": "media/icons/0088.png",
+      "silhouette": "media/silhouettes/0088.png",
+      "artwork": "media/artwork/0088.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его тело состоит из токсичного ила, а после него на земле могут оставаться ядовитые следы.",
+      "en": "Its body is made of toxic sludge, and it can leave poisonous traces on the ground.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0089",
+    "nationalDex": 89,
+    "slug": "muk",
+    "name": {
+      "ru": "Мак",
+      "en": "Muk"
+    },
+    "type1": "poison",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "grimer-line",
+    "heightM": 1.2,
+    "weightKg": 30,
+    "generation": 1,
+    "ability": "Stench",
+    "assets": {
+      "icon": "media/icons/0089.png",
+      "silhouette": "media/silhouettes/0089.png",
+      "artwork": "media/artwork/0089.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его ядовитая слизь настолько опасна, что растения в местах его появления могут погибать.",
+      "en": "Its poisonous slime is so dangerous that plants may die where it passes.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0090",
+    "nationalDex": 90,
+    "slug": "shellder",
+    "name": {
+      "ru": "Шеллдер",
+      "en": "Shellder"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "sea",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "shellder-line",
+    "heightM": 0.3,
+    "weightKg": 4,
+    "generation": 1,
+    "ability": "Shell Armor",
+    "assets": {
+      "icon": "media/icons/0090.png",
+      "silhouette": "media/silhouettes/0090.png",
+      "artwork": "media/artwork/0090.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его панцирь невероятно твёрдый, а из-под него высовывается длинный язык.",
+      "en": "Its shell is incredibly hard, and a long tongue emerges from beneath it.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0091",
+    "nationalDex": 91,
+    "slug": "cloyster",
+    "name": {
+      "ru": "Клойстер",
+      "en": "Cloyster"
+    },
+    "type1": "water",
+    "type2": "ice",
+    "habitat": "sea",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "shellder-line",
+    "heightM": 1.5,
+    "weightKg": 132.5,
+    "generation": 1,
+    "ability": "Shell Armor",
+    "assets": {
+      "icon": "media/icons/0091.png",
+      "silhouette": "media/silhouettes/0091.png",
+      "artwork": "media/artwork/0091.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его панцирь покрыт острыми шипами и настолько крепок, что почти не открывается.",
+      "en": "Its shell is covered in sharp spikes and is so hard that it almost never opens.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0092",
+    "nationalDex": 92,
+    "slug": "gastly",
+    "name": {
+      "ru": "Гастли",
+      "en": "Gastly"
+    },
+    "type1": "ghost",
+    "type2": "poison",
+    "habitat": "cave",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "gastly-line",
+    "heightM": 1.3,
+    "weightKg": 0.1,
+    "generation": 1,
+    "ability": "Levitate",
+    "assets": {
+      "icon": "media/icons/0092.png",
+      "silhouette": "media/silhouettes/0092.png",
+      "artwork": "media/artwork/0092.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его тело почти полностью состоит из ядовитого газа, который может проникать в самые маленькие щели.",
+      "en": "Its body is almost entirely made of poisonous gas, which can seep through tiny gaps.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0093",
+    "nationalDex": 93,
+    "slug": "haunter",
+    "name": {
+      "ru": "Хонтер",
+      "en": "Haunter"
+    },
+    "type1": "ghost",
+    "type2": "poison",
+    "habitat": "cave",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "gastly-line",
+    "heightM": 1.6,
+    "weightKg": 0.1,
+    "generation": 1,
+    "ability": "Levitate",
+    "assets": {
+      "icon": "media/icons/0093.png",
+      "silhouette": "media/silhouettes/0093.png",
+      "artwork": "media/artwork/0093.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он способен проходить сквозь стены, а его прикосновение постепенно отнимает жизненную энергию.",
+      "en": "It can pass through walls, and its touch gradually drains life energy.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0094",
+    "nationalDex": 94,
+    "slug": "gengar",
+    "name": {
+      "ru": "Генгар",
+      "en": "Gengar"
+    },
+    "type1": "ghost",
+    "type2": "poison",
+    "habitat": "cave",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "gastly-line",
+    "heightM": 1.5,
+    "weightKg": 40.5,
+    "generation": 1,
+    "ability": "Cursed Body",
+    "assets": {
+      "icon": "media/icons/0094.png",
+      "silhouette": "media/silhouettes/0094.png",
+      "artwork": "media/artwork/0094.png",
+      "card": "media/cards/0094.webp",
+      "tcgCardId": "base3-5",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он прячется в тени людей и понижает температуру воздуха вокруг себя.",
+      "en": "It hides in people's shadows and lowers the temperature of the air around it.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0095",
+    "nationalDex": 95,
+    "slug": "onix",
+    "name": {
+      "ru": "Оникс",
+      "en": "Onix"
+    },
+    "type1": "rock",
+    "type2": "ground",
+    "habitat": "cave",
+    "colors": [
+      "gray"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "onix-line",
+    "heightM": 8.8,
+    "weightKg": 210,
+    "generation": 1,
+    "ability": "Rock Head",
+    "assets": {
+      "icon": "media/icons/0095.png",
+      "silhouette": "media/silhouettes/0095.png",
+      "artwork": "media/artwork/0095.png",
+      "card": "media/cards/0095.webp",
+      "tcgCardId": "base1-56",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он прокладывает длинные тоннели под землёй, двигаясь сквозь твёрдую породу.",
+      "en": "It digs long tunnels underground, moving through solid rock.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0096",
+    "nationalDex": 96,
+    "slug": "drowzee",
+    "name": {
+      "ru": "Дроузи",
+      "en": "Drowzee"
+    },
+    "type1": "psychic",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "drowzee-line",
+    "heightM": 1,
+    "weightKg": 32.4,
+    "generation": 1,
+    "ability": "Insomnia",
+    "assets": {
+      "icon": "media/icons/0096.png",
+      "silhouette": "media/silhouettes/0096.png",
+      "artwork": "media/artwork/0096.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он питается снами людей и способен запоминать увиденные во сне образы.",
+      "en": "It feeds on people's dreams and can remember images it sees in them.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0097",
+    "nationalDex": 97,
+    "slug": "hypno",
+    "name": {
+      "ru": "Гипно",
+      "en": "Hypno"
+    },
+    "type1": "psychic",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "drowzee-line",
+    "heightM": 1.6,
+    "weightKg": 75.6,
+    "generation": 1,
+    "ability": "Insomnia",
+    "assets": {
+      "icon": "media/icons/0097.png",
+      "silhouette": "media/silhouettes/0097.png",
+      "artwork": "media/artwork/0097.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он раскачивает маятник перед противниками, погружая их в сон.",
+      "en": "It swings a pendulum in front of opponents to lull them to sleep.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0098",
+    "nationalDex": 98,
+    "slug": "krabby",
+    "name": {
+      "ru": "Крабби",
+      "en": "Krabby"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "krabby-line",
+    "heightM": 0.4,
+    "weightKg": 6.5,
+    "generation": 1,
+    "ability": "Hyper Cutter",
+    "assets": {
+      "icon": "media/icons/0098.png",
+      "silhouette": "media/silhouettes/0098.png",
+      "artwork": "media/artwork/0098.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Если он теряет клешню, та со временем может отрасти снова.",
+      "en": "If it loses a claw, it can eventually grow a replacement.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0099",
+    "nationalDex": 99,
+    "slug": "kingler",
+    "name": {
+      "ru": "Кинглер",
+      "en": "Kingler"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "krabby-line",
+    "heightM": 1.3,
+    "weightKg": 60,
+    "generation": 1,
+    "ability": "Hyper Cutter",
+    "assets": {
+      "icon": "media/icons/0099.png",
+      "silhouette": "media/silhouettes/0099.png",
+      "artwork": "media/artwork/0099.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Одна его клешня огромна и невероятно сильна, но из-за её веса ему трудно удерживать равновесие.",
+      "en": "One of its claws is enormous and incredibly strong, but its weight makes balance difficult.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0100",
+    "nationalDex": 100,
+    "slug": "voltorb",
+    "name": {
+      "ru": "Волторб",
+      "en": "Voltorb"
+    },
+    "type1": "electric",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "voltorb-line",
+    "heightM": 0.5,
+    "weightKg": 10.4,
+    "generation": 1,
+    "ability": "Soundproof",
+    "assets": {
+      "icon": "media/icons/0100.png",
+      "silhouette": "media/silhouettes/0100.png",
+      "artwork": "media/artwork/0100.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он похож на обычный покебол, из-за чего его нередко принимают за предмет, а не за покемона.",
+      "en": "It looks like an ordinary Poké Ball, so people sometimes mistake it for an item rather than a Pokémon.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0101",
+    "nationalDex": 101,
+    "slug": "electrode",
+    "name": {
+      "ru": "Электрод",
+      "en": "Electrode"
+    },
+    "type1": "electric",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "voltorb-line",
+    "heightM": 1.2,
+    "weightKg": 66.6,
+    "generation": 1,
+    "ability": "Soundproof",
+    "assets": {
+      "icon": "media/icons/0101.png",
+      "silhouette": "media/silhouettes/0101.png",
+      "artwork": "media/artwork/0101.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он накапливает огромное количество электричества и может взорваться даже от небольшого раздражителя.",
+      "en": "It stores huge amounts of electricity and can explode when startled by a small stimulus.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0102",
+    "nationalDex": 102,
+    "slug": "exeggcute",
+    "name": {
+      "ru": "Экзеггут",
+      "en": "Exeggcute"
+    },
+    "type1": "grass",
+    "type2": "psychic",
+    "habitat": "forest",
+    "colors": [
+      "pink"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "exeggcute-line",
+    "heightM": 0.4,
+    "weightKg": 2.5,
+    "generation": 1,
+    "ability": "Chlorophyll",
+    "assets": {
+      "icon": "media/icons/0102.png",
+      "silhouette": "media/silhouettes/0102.png",
+      "artwork": "media/artwork/0102.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Это шесть яиц, которые общаются друг с другом телепатически и образуют единое целое.",
+      "en": "It is a group of six eggs that communicate telepathically and act as one.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0103",
+    "nationalDex": 103,
+    "slug": "exeggutor",
+    "name": {
+      "ru": "Экзеггутор",
+      "en": "Exeggutor"
+    },
+    "type1": "grass",
+    "type2": "psychic",
+    "habitat": "forest",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "exeggcute-line",
+    "heightM": 2,
+    "weightKg": 120,
+    "generation": 1,
+    "ability": "Chlorophyll",
+    "assets": {
+      "icon": "media/icons/0103.png",
+      "silhouette": "media/silhouettes/0103.png",
+      "artwork": "media/artwork/0103.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "У него несколько голов, и каждая из них способна думать независимо от остальных.",
+      "en": "It has several heads, and each one can think independently of the others.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0104",
+    "nationalDex": 104,
+    "slug": "cubone",
+    "name": {
+      "ru": "Кубон",
+      "en": "Cubone"
+    },
+    "type1": "ground",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "cubone-line",
+    "heightM": 0.4,
+    "weightKg": 6.5,
+    "generation": 1,
+    "ability": "Rock Head",
+    "assets": {
+      "icon": "media/icons/0104.png",
+      "silhouette": "media/silhouettes/0104.png",
+      "artwork": "media/artwork/0104.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он носит на голове череп, который служит ему защитой и напоминает о его прошлом.",
+      "en": "It wears a skull on its head as protection and as a reminder of its past.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0105",
+    "nationalDex": 105,
+    "slug": "marowak",
+    "name": {
+      "ru": "Маровак",
+      "en": "Marowak"
+    },
+    "type1": "ground",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "cubone-line",
+    "heightM": 1,
+    "weightKg": 45,
+    "generation": 1,
+    "ability": "Rock Head",
+    "assets": {
+      "icon": "media/icons/0105.png",
+      "silhouette": "media/silhouettes/0105.png",
+      "artwork": "media/artwork/0105.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он сражается прочной костью, которую использует как бумеранг и оружие ближнего боя.",
+      "en": "It fights with a sturdy bone that it uses as a boomerang and a close-range weapon.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0106",
+    "nationalDex": 106,
+    "slug": "hitmonlee",
+    "name": {
+      "ru": "Хитмонли",
+      "en": "Hitmonlee"
+    },
+    "type1": "fighting",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "tyrogue-line",
+    "heightM": 1.5,
+    "weightKg": 49.8,
+    "generation": 1,
+    "ability": "Limber",
+    "assets": {
+      "icon": "media/icons/0106.png",
+      "silhouette": "media/silhouettes/0106.png",
+      "artwork": "media/artwork/0106.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его ноги могут растягиваться и сжиматься, позволяя наносить мощные удары ногами.",
+      "en": "Its legs can stretch and contract, allowing it to deliver powerful kicks.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0107",
+    "nationalDex": 107,
+    "slug": "hitmonchan",
+    "name": {
+      "ru": "Хитмончан",
+      "en": "Hitmonchan"
+    },
+    "type1": "fighting",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "tyrogue-line",
+    "heightM": 1.4,
+    "weightKg": 50.2,
+    "generation": 1,
+    "ability": "Keen Eye",
+    "assets": {
+      "icon": "media/icons/0107.png",
+      "silhouette": "media/silhouettes/0107.png",
+      "artwork": "media/artwork/0107.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он наносит удары руками с такой скоростью, что воздух вокруг кулаков начинает закручиваться.",
+      "en": "It punches so quickly that the air around its fists begins to swirl.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0108",
+    "nationalDex": 108,
+    "slug": "lickitung",
+    "name": {
+      "ru": "Ликитунг",
+      "en": "Lickitung"
+    },
+    "type1": "normal",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "pink"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "lickitung-line",
+    "heightM": 1.2,
+    "weightKg": 65.5,
+    "generation": 1,
+    "ability": "Own Tempo",
+    "assets": {
+      "icon": "media/icons/0108.png",
+      "silhouette": "media/silhouettes/0108.png",
+      "artwork": "media/artwork/0108.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его язык может вытягиваться почти на два метра и оставлять неприятное ощущение после прикосновения.",
+      "en": "Its tongue can stretch to nearly two meters and leaves an unpleasant sensation when it touches something.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0109",
+    "nationalDex": 109,
+    "slug": "koffing",
+    "name": {
+      "ru": "Коффинг",
+      "en": "Koffing"
+    },
+    "type1": "poison",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "koffing-line",
+    "heightM": 0.6,
+    "weightKg": 1,
+    "generation": 1,
+    "ability": "Levitate",
+    "assets": {
+      "icon": "media/icons/0109.png",
+      "silhouette": "media/silhouettes/0109.png",
+      "artwork": "media/artwork/0109.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он выпускает ядовитый газ через поры на теле, а при опасности может резко раздуться.",
+      "en": "It releases poisonous gas through pores in its body and can swell up when threatened.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0110",
+    "nationalDex": 110,
+    "slug": "weezing",
+    "name": {
+      "ru": "Визинг",
+      "en": "Weezing"
+    },
+    "type1": "poison",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "koffing-line",
+    "heightM": 1.2,
+    "weightKg": 9.5,
+    "generation": 1,
+    "ability": "Levitate",
+    "assets": {
+      "icon": "media/icons/0110.png",
+      "silhouette": "media/silhouettes/0110.png",
+      "artwork": "media/artwork/0110.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Два Коффинга слились в одно тело, внутри которого смешиваются разные токсичные газы.",
+      "en": "Two Koffing fused into one body, where different poisonous gases mix together.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0111",
+    "nationalDex": 111,
+    "slug": "rhyhorn",
+    "name": {
+      "ru": "Райхорн",
+      "en": "Rhyhorn"
+    },
+    "type1": "ground",
+    "type2": "rock",
+    "habitat": "rough-terrain",
+    "colors": [
+      "gray"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "rhyhorn-line",
+    "heightM": 1,
+    "weightKg": 115,
+    "generation": 1,
+    "ability": "Lightning Rod",
+    "assets": {
+      "icon": "media/icons/0111.png",
+      "silhouette": "media/silhouettes/0111.png",
+      "artwork": "media/artwork/0111.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он может разгоняться до высокой скорости и таранить всё на своём пути, почти не замечая боли.",
+      "en": "It can charge at high speed and ram into anything in its path with little regard for pain.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0112",
+    "nationalDex": 112,
+    "slug": "rhydon",
+    "name": {
+      "ru": "Райдон",
+      "en": "Rhydon"
+    },
+    "type1": "ground",
+    "type2": "rock",
+    "habitat": "rough-terrain",
+    "colors": [
+      "gray"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "rhyhorn-line",
+    "heightM": 1.9,
+    "weightKg": 120,
+    "generation": 1,
+    "ability": "Lightning Rod",
+    "assets": {
+      "icon": "media/icons/0112.png",
+      "silhouette": "media/silhouettes/0112.png",
+      "artwork": "media/artwork/0112.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его толстая кожа выдерживает удары, а мощный рог способен пробивать твёрдые поверхности.",
+      "en": "Its thick hide withstands impacts, and its powerful horn can pierce hard surfaces.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0113",
+    "nationalDex": 113,
+    "slug": "chansey",
+    "name": {
+      "ru": "Ченси",
+      "en": "Chansey"
+    },
+    "type1": "normal",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "pink"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "happiny-line",
+    "heightM": 1.1,
+    "weightKg": 34.6,
+    "generation": 1,
+    "ability": "Natural Cure",
+    "assets": {
+      "icon": "media/icons/0113.png",
+      "silhouette": "media/silhouettes/0113.png",
+      "artwork": "media/artwork/0113.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он откладывает питательные яйца, которые, по легендам, возвращают силы тем, кто их съест.",
+      "en": "It lays nutritious eggs that are said to restore strength to those who eat them.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0114",
+    "nationalDex": 114,
+    "slug": "tangela",
+    "name": {
+      "ru": "Танджела",
+      "en": "Tangela"
+    },
+    "type1": "grass",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "tangela-line",
+    "heightM": 1,
+    "weightKg": 35,
+    "generation": 1,
+    "ability": "Chlorophyll",
+    "assets": {
+      "icon": "media/icons/0114.png",
+      "silhouette": "media/silhouettes/0114.png",
+      "artwork": "media/artwork/0114.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его тело покрыто гибкими лианами, которые могут отрастать заново, если их оборвать.",
+      "en": "Its body is covered in flexible vines that can grow back if they are torn off.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0115",
+    "nationalDex": 115,
+    "slug": "kangaskhan",
+    "name": {
+      "ru": "Кангаскан",
+      "en": "Kangaskhan"
+    },
+    "type1": "normal",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "kangaskhan-line",
+    "heightM": 2.2,
+    "weightKg": 80,
+    "generation": 1,
+    "ability": "Early Bird",
+    "assets": {
+      "icon": "media/icons/0115.png",
+      "silhouette": "media/silhouettes/0115.png",
+      "artwork": "media/artwork/0115.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Самка этого вида носит детёныша в специальной сумке на животе и яростно его защищает.",
+      "en": "The female carries its young in a pouch on her belly and protects it fiercely.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0116",
+    "nationalDex": 116,
+    "slug": "horsea",
+    "name": {
+      "ru": "Хорси",
+      "en": "Horsea"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "sea",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "horsea-line",
+    "heightM": 0.4,
+    "weightKg": 8,
+    "generation": 1,
+    "ability": "Swift Swim",
+    "assets": {
+      "icon": "media/icons/0116.png",
+      "silhouette": "media/silhouettes/0116.png",
+      "artwork": "media/artwork/0116.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он стреляет чернилами в противников и удерживается на месте, обвивая хвостом водоросли.",
+      "en": "It shoots ink at opponents and anchors itself by wrapping its tail around seaweed.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0117",
+    "nationalDex": 117,
+    "slug": "seadra",
+    "name": {
+      "ru": "Сидра",
+      "en": "Seadra"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "sea",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "horsea-line",
+    "heightM": 1.2,
+    "weightKg": 25,
+    "generation": 1,
+    "ability": "Poison Point",
+    "assets": {
+      "icon": "media/icons/0117.png",
+      "silhouette": "media/silhouettes/0117.png",
+      "artwork": "media/artwork/0117.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его ядовитые шипы могут поранить даже того, кто просто прикоснётся к его телу.",
+      "en": "Its poisonous spikes can injure anyone who simply touches its body.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0118",
+    "nationalDex": 118,
+    "slug": "goldeen",
+    "name": {
+      "ru": "Голдин",
+      "en": "Goldeen"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "goldeen-line",
+    "heightM": 0.6,
+    "weightKg": 15,
+    "generation": 1,
+    "ability": "Swift Swim",
+    "assets": {
+      "icon": "media/icons/0118.png",
+      "silhouette": "media/silhouettes/0118.png",
+      "artwork": "media/artwork/0118.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он плавает против течения и строит гнёзда на речном дне, защищая отложенную икру.",
+      "en": "It swims against the current and builds nests on riverbeds to protect its eggs.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0119",
+    "nationalDex": 119,
+    "slug": "seaking",
+    "name": {
+      "ru": "Сикинг",
+      "en": "Seaking"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "goldeen-line",
+    "heightM": 1.3,
+    "weightKg": 39,
+    "generation": 1,
+    "ability": "Swift Swim",
+    "assets": {
+      "icon": "media/icons/0119.png",
+      "silhouette": "media/silhouettes/0119.png",
+      "artwork": "media/artwork/0119.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его рог помогает пробиваться через речное дно, а в брачный период он собирается большими стаями.",
+      "en": "Its horn helps it dig into riverbeds, and it gathers in large groups during mating season.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0120",
+    "nationalDex": 120,
+    "slug": "staryu",
+    "name": {
+      "ru": "Старью",
+      "en": "Staryu"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "sea",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "staryu-line",
+    "heightM": 0.8,
+    "weightKg": 34.5,
+    "generation": 1,
+    "ability": "Illuminate",
+    "assets": {
+      "icon": "media/icons/0120.png",
+      "silhouette": "media/silhouettes/0120.png",
+      "artwork": "media/artwork/0120.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "В центре его тела находится драгоценный камень, который светится, когда он испускает сигналы.",
+      "en": "A jewel sits at the center of its body and glows when it sends out signals.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0121",
+    "nationalDex": 121,
+    "slug": "starmie",
+    "name": {
+      "ru": "Старми",
+      "en": "Starmie"
+    },
+    "type1": "water",
+    "type2": "psychic",
+    "habitat": "sea",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "staryu-line",
+    "heightM": 1.1,
+    "weightKg": 80,
+    "generation": 1,
+    "ability": "Illuminate",
+    "assets": {
+      "icon": "media/icons/0121.png",
+      "silhouette": "media/silhouettes/0121.png",
+      "artwork": "media/artwork/0121.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "У него два драгоценных ядра, а световые сигналы он использует для общения с другими особями.",
+      "en": "It has two gem-like cores and uses pulses of light to communicate with others.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0122",
+    "nationalDex": 122,
+    "slug": "mr-mime",
+    "name": {
+      "ru": "Мистер Майм",
+      "en": "Mr. Mime"
+    },
+    "type1": "psychic",
+    "type2": "fairy",
+    "habitat": "urban",
+    "colors": [
+      "pink"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "mime-jr-line",
+    "heightM": 1.3,
+    "weightKg": 54,
+    "generation": 1,
+    "ability": "Soundproof",
+    "assets": {
+      "icon": "media/icons/0122.png",
+      "silhouette": "media/silhouettes/0122.png",
+      "artwork": "media/artwork/0122.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он создаёт невидимые стены движениями рук, словно изображая их в пантомиме.",
+      "en": "It creates invisible walls with its hand movements, as if performing a mime act.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0123",
+    "nationalDex": 123,
+    "slug": "scyther",
+    "name": {
+      "ru": "Скайтер",
+      "en": "Scyther"
+    },
+    "type1": "bug",
+    "type2": "flying",
+    "habitat": "grassland",
+    "colors": [
+      "green"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "scyther-line",
+    "heightM": 1.5,
+    "weightKg": 56,
+    "generation": 1,
+    "ability": "Swarm",
+    "assets": {
+      "icon": "media/icons/0123.png",
+      "silhouette": "media/silhouettes/0123.png",
+      "artwork": "media/artwork/0123.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он передвигается почти мгновенно и разрезает траву острыми, похожими на косы руками.",
+      "en": "It moves almost instantly and cuts through grass with its sharp, scythe-like arms.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0124",
+    "nationalDex": 124,
+    "slug": "jynx",
+    "name": {
+      "ru": "Джинкс",
+      "en": "Jynx"
+    },
+    "type1": "ice",
+    "type2": "psychic",
+    "habitat": "urban",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "smoochum-line",
+    "heightM": 1.4,
+    "weightKg": 40.6,
+    "generation": 1,
+    "ability": "Oblivious",
+    "assets": {
+      "icon": "media/icons/0124.png",
+      "silhouette": "media/silhouettes/0124.png",
+      "artwork": "media/artwork/0124.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Её танец с ритмичными движениями бёдер завораживает зрителей и может вводить противников в замешательство.",
+      "en": "Its dance and rhythmic hip movements mesmerize onlookers and can leave opponents bewildered.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0125",
+    "nationalDex": 125,
+    "slug": "electabuzz",
+    "name": {
+      "ru": "Электабазз",
+      "en": "Electabuzz"
+    },
+    "type1": "electric",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "elekid-line",
+    "heightM": 1.1,
+    "weightKg": 30,
+    "generation": 1,
+    "ability": "Static",
+    "assets": {
+      "icon": "media/icons/0125.png",
+      "silhouette": "media/silhouettes/0125.png",
+      "artwork": "media/artwork/0125.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он поглощает электричество и часто появляется рядом с электростанциями во время грозы.",
+      "en": "It absorbs electricity and often appears near power plants during thunderstorms.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0126",
+    "nationalDex": 126,
+    "slug": "magmar",
+    "name": {
+      "ru": "Магмар",
+      "en": "Magmar"
+    },
+    "type1": "fire",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "magby-line",
+    "heightM": 1.3,
+    "weightKg": 44.5,
+    "generation": 1,
+    "ability": "Flame Body",
+    "assets": {
+      "icon": "media/icons/0126.png",
+      "silhouette": "media/silhouettes/0126.png",
+      "artwork": "media/artwork/0126.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его тело очень горячее, а живёт он обычно вблизи вулканов и горячих источников.",
+      "en": "Its body is extremely hot, and it usually lives near volcanoes and hot springs.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0127",
+    "nationalDex": 127,
+    "slug": "pinsir",
+    "name": {
+      "ru": "Пинсир",
+      "en": "Pinsir"
+    },
+    "type1": "bug",
+    "type2": null,
+    "habitat": "forest",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "pinsir-line",
+    "heightM": 1.5,
+    "weightKg": 55,
+    "generation": 1,
+    "ability": "Hyper Cutter",
+    "assets": {
+      "icon": "media/icons/0127.png",
+      "silhouette": "media/silhouettes/0127.png",
+      "artwork": "media/artwork/0127.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он хватает противников мощными клешнями и способен подбрасывать их в воздух.",
+      "en": "It grabs opponents with powerful pincers and can toss them into the air.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0128",
+    "nationalDex": 128,
+    "slug": "tauros",
+    "name": {
+      "ru": "Торос",
+      "en": "Tauros"
+    },
+    "type1": "normal",
+    "type2": null,
+    "habitat": "grassland",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "tauros-line",
+    "heightM": 1.4,
+    "weightKg": 88.4,
+    "generation": 1,
+    "ability": "Intimidate",
+    "assets": {
+      "icon": "media/icons/0128.png",
+      "silhouette": "media/silhouettes/0128.png",
+      "artwork": "media/artwork/0128.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Перед атакой он хлещет себя тремя хвостами, чтобы разжечь боевой азарт.",
+      "en": "Before charging, it whips itself with its three tails to build up its fighting spirit.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0129",
+    "nationalDex": 129,
+    "slug": "magikarp",
+    "name": {
+      "ru": "Мэджикарп",
+      "en": "Magikarp"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "magikarp-line",
+    "heightM": 0.9,
+    "weightKg": 10,
+    "generation": 1,
+    "ability": "Swift Swim",
+    "assets": {
+      "icon": "media/icons/0129.png",
+      "silhouette": "media/silhouettes/0129.png",
+      "artwork": "media/artwork/0129.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его плавательные способности довольно слабы, зато он способен высоко выпрыгивать из воды.",
+      "en": "It is a poor swimmer, but it can leap high out of the water.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0130",
+    "nationalDex": 130,
+    "slug": "gyarados",
+    "name": {
+      "ru": "Гаярдос",
+      "en": "Gyarados"
+    },
+    "type1": "water",
+    "type2": "flying",
+    "habitat": "waters-edge",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "magikarp-line",
+    "heightM": 6.5,
+    "weightKg": 235,
+    "generation": 1,
+    "ability": "Intimidate",
+    "assets": {
+      "icon": "media/icons/0130.png",
+      "silhouette": "media/silhouettes/0130.png",
+      "artwork": "media/artwork/0130.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Когда он приходит в ярость, то начинает разрушать всё вокруг и может не остановиться даже после победы.",
+      "en": "When enraged, it destroys everything around it and may not stop even after winning.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0131",
+    "nationalDex": 131,
+    "slug": "lapras",
+    "name": {
+      "ru": "Лапрас",
+      "en": "Lapras"
+    },
+    "type1": "water",
+    "type2": "ice",
+    "habitat": "sea",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "lapras-line",
+    "heightM": 2.5,
+    "weightKg": 220,
+    "generation": 1,
+    "ability": "Water Absorb",
+    "assets": {
+      "icon": "media/icons/0131.png",
+      "silhouette": "media/silhouettes/0131.png",
+      "artwork": "media/artwork/0131.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он настолько умён и дружелюбен, что способен понимать человеческую речь и перевозить людей через море.",
+      "en": "It is so intelligent and friendly that it can understand human speech and carry people across the sea.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0132",
+    "nationalDex": 132,
+    "slug": "ditto",
+    "name": {
+      "ru": "Дитто",
+      "en": "Ditto"
+    },
+    "type1": "normal",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "ditto-line",
+    "heightM": 0.3,
+    "weightKg": 4,
+    "generation": 1,
+    "ability": "Limber",
+    "assets": {
+      "icon": "media/icons/0132.png",
+      "silhouette": "media/silhouettes/0132.png",
+      "artwork": "media/artwork/0132.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он может менять структуру собственного тела, чтобы превращаться в других существ и предметы.",
+      "en": "It can alter its body's structure to transform into other creatures and objects.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0133",
+    "nationalDex": 133,
+    "slug": "eevee",
+    "name": {
+      "ru": "Иви",
+      "en": "Eevee"
+    },
+    "type1": "normal",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "eevee-line",
+    "heightM": 0.3,
+    "weightKg": 6.5,
+    "generation": 1,
+    "ability": "Run Away",
+    "assets": {
+      "icon": "media/icons/0133.png",
+      "silhouette": "media/silhouettes/0133.png",
+      "artwork": "media/artwork/0133.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его генетический код нестабилен, поэтому он способен эволюционировать в несколько разных форм.",
+      "en": "Its genetic code is unstable, allowing it to evolve into several different forms.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0134",
+    "nationalDex": 134,
+    "slug": "vaporeon",
+    "name": {
+      "ru": "Вапореон",
+      "en": "Vaporeon"
+    },
+    "type1": "water",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "eevee-line",
+    "heightM": 1,
+    "weightKg": 29,
+    "generation": 1,
+    "ability": "Water Absorb",
+    "assets": {
+      "icon": "media/icons/0134.png",
+      "silhouette": "media/silhouettes/0134.png",
+      "artwork": "media/artwork/0134.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его клетки похожи на молекулы воды, поэтому в воде он может полностью сливаться с окружающей средой.",
+      "en": "Its cells resemble water molecules, allowing it to blend completely into its surroundings in water.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0135",
+    "nationalDex": 135,
+    "slug": "jolteon",
+    "name": {
+      "ru": "Джолтеон",
+      "en": "Jolteon"
+    },
+    "type1": "electric",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "eevee-line",
+    "heightM": 0.8,
+    "weightKg": 24.5,
+    "generation": 1,
+    "ability": "Volt Absorb",
+    "assets": {
+      "icon": "media/icons/0135.png",
+      "silhouette": "media/silhouettes/0135.png",
+      "artwork": "media/artwork/0135.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его шерсть накапливает электричество, а при опасности он выпускает разряды через игольчатые волоски.",
+      "en": "Its fur stores electricity, and it fires sparks through needle-like hairs when threatened.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0136",
+    "nationalDex": 136,
+    "slug": "flareon",
+    "name": {
+      "ru": "Флареон",
+      "en": "Flareon"
+    },
+    "type1": "fire",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "red"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "eevee-line",
+    "heightM": 0.9,
+    "weightKg": 25,
+    "generation": 1,
+    "ability": "Flash Fire",
+    "assets": {
+      "icon": "media/icons/0136.png",
+      "silhouette": "media/silhouettes/0136.png",
+      "artwork": "media/artwork/0136.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Внутри его тела находится огненный мешок, который помогает ему накапливать и выпускать тепло.",
+      "en": "A flame sac inside its body helps it store heat and breathe fire.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0137",
+    "nationalDex": 137,
+    "slug": "porygon",
+    "name": {
+      "ru": "Поригон",
+      "en": "Porygon"
+    },
+    "type1": "normal",
+    "type2": null,
+    "habitat": "urban",
+    "colors": [
+      "pink"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "porygon-line",
+    "heightM": 0.8,
+    "weightKg": 36.5,
+    "generation": 1,
+    "ability": "Trace",
+    "assets": {
+      "icon": "media/icons/0137.png",
+      "silhouette": "media/silhouettes/0137.png",
+      "artwork": "media/artwork/0137.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он сделан из компьютерных данных и способен перемещаться по цифровым сетям.",
+      "en": "It was created from computer data and can travel through digital networks.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0138",
+    "nationalDex": 138,
+    "slug": "omanyte",
+    "name": {
+      "ru": "Оманайт",
+      "en": "Omanyte"
+    },
+    "type1": "rock",
+    "type2": "water",
+    "habitat": "sea",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "omanyte-line",
+    "heightM": 0.4,
+    "weightKg": 7.5,
+    "generation": 1,
+    "ability": "Swift Swim",
+    "assets": {
+      "icon": "media/icons/0138.png",
+      "silhouette": "media/silhouettes/0138.png",
+      "artwork": "media/artwork/0138.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он был восстановлен из окаменелости и когда-то обитал в древних морях.",
+      "en": "It was revived from a fossil and once lived in ancient seas.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0139",
+    "nationalDex": 139,
+    "slug": "omastar",
+    "name": {
+      "ru": "Омастар",
+      "en": "Omastar"
+    },
+    "type1": "rock",
+    "type2": "water",
+    "habitat": "sea",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "omanyte-line",
+    "heightM": 1,
+    "weightKg": 35,
+    "generation": 1,
+    "ability": "Swift Swim",
+    "assets": {
+      "icon": "media/icons/0139.png",
+      "silhouette": "media/silhouettes/0139.png",
+      "artwork": "media/artwork/0139.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он использует щупальца, чтобы хватать добычу, а его тяжёлая раковина защищает мягкое тело.",
+      "en": "It uses its tentacles to catch prey, while its heavy shell protects its soft body.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0140",
+    "nationalDex": 140,
+    "slug": "kabuto",
+    "name": {
+      "ru": "Кабуто",
+      "en": "Kabuto"
+    },
+    "type1": "rock",
+    "type2": "water",
+    "habitat": "sea",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "kabuto-line",
+    "heightM": 0.5,
+    "weightKg": 11.5,
+    "generation": 1,
+    "ability": "Swift Swim",
+    "assets": {
+      "icon": "media/icons/0140.png",
+      "silhouette": "media/silhouettes/0140.png",
+      "artwork": "media/artwork/0140.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он был возрождён из окаменелости и имеет глаза на спине, чтобы замечать опасность сзади.",
+      "en": "It was revived from a fossil and has eyes on its back to watch for danger behind it.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0141",
+    "nationalDex": 141,
+    "slug": "kabutops",
+    "name": {
+      "ru": "Кабутопс",
+      "en": "Kabutops"
+    },
+    "type1": "rock",
+    "type2": "water",
+    "habitat": "sea",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "kabuto-line",
+    "heightM": 1.3,
+    "weightKg": 40.5,
+    "generation": 1,
+    "ability": "Swift Swim",
+    "assets": {
+      "icon": "media/icons/0141.png",
+      "silhouette": "media/silhouettes/0141.png",
+      "artwork": "media/artwork/0141.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его серповидные лезвия позволяют быстро рассекать воду и преследовать добычу.",
+      "en": "Its sickle-shaped blades let it slice through water and chase prey quickly.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0142",
+    "nationalDex": 142,
+    "slug": "aerodactyl",
+    "name": {
+      "ru": "Аэродактиль",
+      "en": "Aerodactyl"
+    },
+    "type1": "rock",
+    "type2": "flying",
+    "habitat": "mountain",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "aerodactyl-line",
+    "heightM": 1.8,
+    "weightKg": 59,
+    "generation": 1,
+    "ability": "Rock Head",
+    "assets": {
+      "icon": "media/icons/0142.png",
+      "silhouette": "media/silhouettes/0142.png",
+      "artwork": "media/artwork/0142.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он был воссоздан из окаменелости древнего летающего хищника с острыми клыками.",
+      "en": "It was recreated from the fossil of an ancient flying predator with sharp fangs.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0143",
+    "nationalDex": 143,
+    "slug": "snorlax",
+    "name": {
+      "ru": "Снорлакс",
+      "en": "Snorlax"
+    },
+    "type1": "normal",
+    "type2": null,
+    "habitat": "mountain",
+    "colors": [
+      "black"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "munchlax-line",
+    "heightM": 2.1,
+    "weightKg": 460,
+    "generation": 1,
+    "ability": "Thick Fat",
+    "assets": {
+      "icon": "media/icons/0143.png",
+      "silhouette": "media/silhouettes/0143.png",
+      "artwork": "media/artwork/0143.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он способен съедать около 400 килограммов пищи за день, после чего сразу засыпает.",
+      "en": "It can eat about 400 kilograms of food in a day and falls asleep soon afterward.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0144",
+    "nationalDex": 144,
+    "slug": "articuno",
+    "name": {
+      "ru": "Артикуно",
+      "en": "Articuno"
+    },
+    "type1": "ice",
+    "type2": "flying",
+    "habitat": "rare",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "articuno-line",
+    "heightM": 1.7,
+    "weightKg": 55.4,
+    "generation": 1,
+    "ability": "Pressure",
+    "assets": {
+      "icon": "media/icons/0144.png",
+      "silhouette": "media/silhouettes/0144.png",
+      "artwork": "media/artwork/0144.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Эта легендарная птица управляет холодом и может вызывать снегопад взмахами крыльев.",
+      "en": "This legendary bird commands the cold and can summon snowfall with its wings.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0145",
+    "nationalDex": 145,
+    "slug": "zapdos",
+    "name": {
+      "ru": "Запдос",
+      "en": "Zapdos"
+    },
+    "type1": "electric",
+    "type2": "flying",
+    "habitat": "rare",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "zapdos-line",
+    "heightM": 1.6,
+    "weightKg": 52.6,
+    "generation": 1,
+    "ability": "Pressure",
+    "assets": {
+      "icon": "media/icons/0145.png",
+      "silhouette": "media/silhouettes/0145.png",
+      "artwork": "media/artwork/0145.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Эта легендарная птица связана с грозами и появляется среди грозовых облаков.",
+      "en": "This legendary bird is associated with thunderstorms and appears among storm clouds.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0146",
+    "nationalDex": 146,
+    "slug": "moltres",
+    "name": {
+      "ru": "Молдрес",
+      "en": "Moltres"
+    },
+    "type1": "fire",
+    "type2": "flying",
+    "habitat": "rare",
+    "colors": [
+      "yellow"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "moltres-line",
+    "heightM": 2,
+    "weightKg": 60,
+    "generation": 1,
+    "ability": "Pressure",
+    "assets": {
+      "icon": "media/icons/0146.png",
+      "silhouette": "media/silhouettes/0146.png",
+      "artwork": "media/artwork/0146.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Эта легендарная птица окружена пламенем, а её появление связывают с приходом весны.",
+      "en": "This legendary bird is surrounded by flames, and its appearance is associated with the arrival of spring.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0147",
+    "nationalDex": 147,
+    "slug": "dratini",
+    "name": {
+      "ru": "Дратини",
+      "en": "Dratini"
+    },
+    "type1": "dragon",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "dratini-line",
+    "heightM": 1.8,
+    "weightKg": 3.3,
+    "generation": 1,
+    "ability": "Shed Skin",
+    "assets": {
+      "icon": "media/icons/0147.png",
+      "silhouette": "media/silhouettes/0147.png",
+      "artwork": "media/artwork/0147.png",
+      "card": "media/cards/0147.webp",
+      "tcgCardId": "base1-26",
+      "cardSource": "TCGdex",
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он растёт, сбрасывая кожу; такие линьки помогают ему увеличиваться в размерах.",
+      "en": "It grows by shedding its skin, and these molts help it increase in size.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0148",
+    "nationalDex": 148,
+    "slug": "dragonair",
+    "name": {
+      "ru": "Драгонэйр",
+      "en": "Dragonair"
+    },
+    "type1": "dragon",
+    "type2": null,
+    "habitat": "waters-edge",
+    "colors": [
+      "blue"
+    ],
+    "evolutionStage": 2,
+    "evolutionLineId": "dratini-line",
+    "heightM": 4,
+    "weightKg": 16.5,
+    "generation": 1,
+    "ability": "Shed Skin",
+    "assets": {
+      "icon": "media/icons/0148.png",
+      "silhouette": "media/silhouettes/0148.png",
+      "artwork": "media/artwork/0148.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "У него на шее и хвосте находятся драгоценные сферы, а его появление связывают с переменами погоды.",
+      "en": "It has jewel-like orbs on its neck and tail, and its presence is associated with changes in the weather.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0149",
+    "nationalDex": 149,
+    "slug": "dragonite",
+    "name": {
+      "ru": "Драгонайт",
+      "en": "Dragonite"
+    },
+    "type1": "dragon",
+    "type2": "flying",
+    "habitat": "waters-edge",
+    "colors": [
+      "brown"
+    ],
+    "evolutionStage": 3,
+    "evolutionLineId": "dratini-line",
+    "heightM": 2.2,
+    "weightKg": 210,
+    "generation": 1,
+    "ability": "Inner Focus",
+    "assets": {
+      "icon": "media/icons/0149.png",
+      "silhouette": "media/silhouettes/0149.png",
+      "artwork": "media/artwork/0149.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он способен облететь весь земной шар примерно за шестнадцать часов и спасать людей в море.",
+      "en": "It can fly around the world in about sixteen hours and rescue people lost at sea.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0150",
+    "nationalDex": 150,
+    "slug": "mewtwo",
+    "name": {
+      "ru": "Мьюту",
+      "en": "Mewtwo"
+    },
+    "type1": "psychic",
+    "type2": null,
+    "habitat": "rare",
+    "colors": [
+      "purple"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "mewtwo-line",
+    "heightM": 2,
+    "weightKg": 122,
+    "generation": 1,
+    "ability": "Pressure",
+    "assets": {
+      "icon": "media/icons/0150.png",
+      "silhouette": "media/silhouettes/0150.png",
+      "artwork": "media/artwork/0150.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Он был создан в результате генетических экспериментов и обладает чрезвычайно мощными психическими способностями.",
+      "en": "It was created through genetic experiments and possesses extraordinarily powerful psychic abilities.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  },
+  {
+    "id": "0151",
+    "nationalDex": 151,
+    "slug": "mew",
+    "name": {
+      "ru": "Мью",
+      "en": "Mew"
+    },
+    "type1": "psychic",
+    "type2": null,
+    "habitat": "rare",
+    "colors": [
+      "pink"
+    ],
+    "evolutionStage": 1,
+    "evolutionLineId": "mew-line",
+    "heightM": 0.4,
+    "weightKg": 4,
+    "generation": 1,
+    "ability": "Synchronize",
+    "assets": {
+      "icon": "media/icons/0151.png",
+      "silhouette": "media/silhouettes/0151.png",
+      "artwork": "media/artwork/0151.png",
+      "card": null,
+      "tcgCardId": null,
+      "cardSource": null,
+      "cardPageUrl": null
+    },
+    "quote": {
+      "ru": "Его считают редчайшим покемоном, а в его ДНК, согласно легендам, содержится информация обо всех покемонах.",
+      "en": "It is considered extremely rare, and legend says its DNA contains the genetic information of all Pokémon.",
+      "source": {
+        "provider": "Pokedle",
+        "type": "curated-factual-clue",
+        "status": "curated"
+      }
+    }
+  }
+]
